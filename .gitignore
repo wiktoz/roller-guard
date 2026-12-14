@@ -1,2 +1,19 @@
 build/
 __pycache__/
+.venv/
+venv
+
+# sekrety: klucze węzłów, CA i certyfikaty (tools/provision_node.py, tools/gen_pki.py)
+secrets/
+*.key
+.env
+
+# centrala
+node_modules/
+dist/
+*.db
+*.sqlite3
+.DS_Store
+
+# lokalna konfiguracja edytora (ścieżki z konkretnego komputera)
+.vscode/
