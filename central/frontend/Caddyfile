@@ -1,0 +1,32 @@
+# Panel operatora Roller Guard: pliki statyczne + /api do backendu.
+# Lokalnie: certyfikat z CA projektu (tools/gen_pki.py). W GCP z domeną:
+#   RG_PANEL_SITE=panel.example.com  RG_PANEL_TLS=admin@example.com   (Let's Encrypt)
+{
+	admin off
+}
+
+{$RG_PANEL_SITE::443} {
+	tls {$RG_PANEL_TLS:/pki/panel.crt /pki/panel.key}
+	encode gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		Content-Security-Policy "default-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy no-referrer
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	handle /api/* {
+		reverse_proxy backend:8000 {
+			header_up X-Forwarded-For {remote_host}
+		}
+	}
+	handle {
+		root * /srv
+		try_files {path} /index.html
+		file_server
+	}
+}

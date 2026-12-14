@@ -1,0 +1,40 @@
+# Usługa bramki Roller Guard (Raspberry Pi). Instalacja: tools/deploy_gateway.sh
+[Unit]
+Description=Roller Guard - bramka radiowa
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=rg-gw
+Group=rg-gw
+SupplementaryGroups=spi
+WorkingDirectory=/opt/roller-guard/gateway
+EnvironmentFile=/etc/roller-guard/gateway.env
+ExecStart=/opt/roller-guard/gateway/.venv/bin/python -m service
+Restart=always
+RestartSec=3
+
+# Utwardzenie: usługa widzi tylko swój kod (tylko do odczytu), swoje sekrety i SPI radia.
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadOnlyPaths=/opt/roller-guard /etc/roller-guard
+DevicePolicy=closed
+DeviceAllow=/dev/spidev0.0 rw
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

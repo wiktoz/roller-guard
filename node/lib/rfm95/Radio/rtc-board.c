@@ -726,7 +726,7 @@ void RTC_IRQHandler( void )    // changed for STM32U5 - PK
 //    BlockLowPowerDuringTask( false );
     BlockLowPowerDuringTask( true );   // PK bugfix
 //    DelayMs(10);   // BUG FIX PK
-    printf("RTC_IRQHandler\n\r");
+    /* printf w przerwaniu blokuje DIO radia (ten sam priorytet) na ~1,5 ms: wyłączone (Roller Guard) */
     TimerIrqHandler( );
 }
 

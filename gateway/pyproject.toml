@@ -1,0 +1,19 @@
+[project]
+name = "rollerguard-gateway"
+version = "0.1.0"
+description = "Roller Guard: bramka radiowa (RPi + RFM95) i biblioteka protokołu"
+requires-python = ">=3.13"
+dependencies = [
+    "cryptography>=44",
+    "paho-mqtt>=2.1",
+    "spidev>=3.8 ; sys_platform == 'linux'",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

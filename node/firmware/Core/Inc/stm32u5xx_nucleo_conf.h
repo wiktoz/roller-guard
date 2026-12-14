@@ -49,8 +49,8 @@ extern "C" {
 #define USE_STM32U5XX_NUCLEO
 
 /* COM define */
-#define USE_COM_LOG                         0U
-#define USE_BSP_COM_FEATURE                 0U
+#define USE_COM_LOG                         1U   /* Roller Guard: printf na VCP (USART1) */
+#define USE_BSP_COM_FEATURE                 1U   /* Roller Guard: konsola */
 
 /* IRQ priorities */
 #define BSP_BUTTON_USER_IT_PRIORITY         15U
