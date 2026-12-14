@@ -1,0 +1,56 @@
+# Centrala Roller Guard. Ten sam plik lokalnie (laptop) i na maszynie wirtualnej w GCP.
+#   cp .env.example .env      # raz, potem ewentualnie edycja
+#   docker compose up -d
+# Sekrety (secrets/pki) generuje tools/gen_pki.py; nie trafiają do obrazów ani do repozytorium.
+name: rollerguard
+
+services:
+  broker:
+    image: eclipse-mosquitto:2.0
+    entrypoint: ["/bin/sh", "/rg/entrypoint.sh"]
+    ports:
+      - "${RG_MQTT_PORT:-8883}:8883"
+    volumes:
+      - ./broker:/rg:ro
+      - ${RG_PKI_DIR:-../secrets/pki}/ca.crt:/pki/ca.crt:ro
+      - ${RG_PKI_DIR:-../secrets/pki}/broker.crt:/pki/broker.crt:ro
+      - ${RG_PKI_DIR:-../secrets/pki}/broker.key:/pki/broker.key:ro
+      - broker-data:/mosquitto/data
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: ${RG_DATABASE_URL:-sqlite:////data/rollerguard.db}
+      RG_MQTT_HOST: broker                 # nazwa jest w SAN certyfikatu brokera
+      RG_MQTT_PORT: "8883"
+      RG_COOKIE_SECURE: "1"
+    volumes:
+      - ${RG_PKI_DIR:-../secrets/pki}/ca.crt:/pki/ca.crt:ro
+      - ${RG_PKI_DIR:-../secrets/pki}/backend.crt:/pki/backend.crt:ro
+      - ${RG_PKI_DIR:-../secrets/pki}/backend.key:/pki/backend.key:ro
+      - ${RG_USERS_FILE:-../secrets/central/users.json}:/secrets/users.json:ro
+      - backend-data:/data
+    tmpfs:
+      - /run/rg
+    depends_on: [broker]
+    restart: unless-stopped                # backend nie ma portu na zewnątrz: tylko przez panel
+
+  panel:
+    build: ./frontend
+    ports:
+      - "${RG_PANEL_PORT:-443}:443"
+    environment:
+      RG_PANEL_SITE: ${RG_PANEL_SITE:-:443}
+      RG_PANEL_TLS: ${RG_PANEL_TLS:-/pki/panel.crt /pki/panel.key}
+    volumes:
+      - ${RG_PKI_DIR:-../secrets/pki}/panel.crt:/pki/panel.crt:ro
+      - ${RG_PKI_DIR:-../secrets/pki}/panel.key:/pki/panel.key:ro
+      - panel-data:/data
+    depends_on: [backend]
+    restart: unless-stopped
+
+volumes:
+  broker-data:
+  backend-data:
+  panel-data:

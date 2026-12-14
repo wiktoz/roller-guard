@@ -1,0 +1,20 @@
+# ACL brokera. Użytkownik = CN certyfikatu klienta (use_identity_as_username).
+# Wszystko, czego tu nie ma, jest zabronione.
+# Kontrakt tematów: docs/02-protokol.md, rozdz. 10.
+
+# --- bramki (CN = gw-XX): publikują tylko we własnych tematach, czytają tylko własne komendy
+pattern write rg/v1/gw/%u/status
+pattern write rg/v1/gw/%u/alarm
+pattern write rg/v1/gw/%u/node/+/event
+pattern write rg/v1/gw/%u/node/+/status
+pattern write rg/v1/gw/%u/cmd/result
+pattern read  rg/v1/gw/%u/cmd
+
+# --- backend centrali: czyta wszystko od bramek, wysyła komendy
+user backend
+topic read  rg/v1/gw/+/status
+topic read  rg/v1/gw/+/alarm
+topic read  rg/v1/gw/+/node/+/event
+topic read  rg/v1/gw/+/node/+/status
+topic read  rg/v1/gw/+/cmd/result
+topic write rg/v1/gw/+/cmd
