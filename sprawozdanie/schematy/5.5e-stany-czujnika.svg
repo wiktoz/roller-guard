@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<ellipse cx="25.0" cy="120.0" rx="10.0" ry="10.0" fill="#3C3D2C" stroke="#3C3D2C"/>
+<rect x="70" y="90" width="200" height="60" rx="9.0" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="170.0" y="117.0" font-size="12" text-anchor="middle" font-weight="bold">Start</text>
+<text x="170.0" y="131.4" font-size="12" text-anchor="middle">samotest kryptografii (25)</text>
+<rect x="70" y="230" width="200" height="60" rx="9.0" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="170.0" y="249.8" font-size="12" text-anchor="middle" font-weight="bold">Błąd samotestu</text>
+<text x="170.0" y="264.2" font-size="12" text-anchor="middle">nie nadaje,</text>
+<text x="170.0" y="278.6" font-size="12" text-anchor="middle">LED1 i LED3 migają</text>
+<rect x="390" y="90" width="240" height="80" rx="12.0" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="510.0" y="119.8" font-size="12" text-anchor="middle" font-weight="bold">JOIN</text>
+<text x="510.0" y="134.2" font-size="12" text-anchor="middle">seria JOIN_REQ na 5 kanałach,</text>
+<text x="510.0" y="148.6" font-size="12" text-anchor="middle">czeka na JOIN_ACK (868,3 MHz)</text>
+<rect x="380" y="280" width="580" height="200" rx="30.0" fill="none" stroke="#77786A"/>
+<text x="388.0" y="296.0" font-size="12" text-anchor="start" font-weight="bold">Sesja</text>
+<rect x="410" y="340" width="200" height="80" rx="12.0" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="510.0" y="369.8" font-size="12" text-anchor="middle" font-weight="bold">niepotwierdzona</text>
+<text x="510.0" y="384.2" font-size="12" text-anchor="middle">STATUS otwierający sesję</text>
+<text x="510.0" y="398.6" font-size="12" text-anchor="middle">(do 3 × co 1,5–2 s)</text>
+<rect x="730" y="340" width="200" height="80" rx="12.0" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="830.0" y="369.8" font-size="12" text-anchor="middle" font-weight="bold">potwierdzona</text>
+<text x="830.0" y="384.2" font-size="12" text-anchor="middle">odpowiedzi na POLL,</text>
+<text x="830.0" y="398.6" font-size="12" text-anchor="middle">zdarzenia z ACK, komendy</text>
+<path d="M35.0,120.0 L70.0,120.0" fill="none" stroke="#4B4C24"/>
+<path d="M60.0,116.0 L70.0,120.0 L60.0,124.0 Z" fill="#4B4C24"/>
+<path d="M170.0,150.0 L170.0,230.0" fill="none" stroke="#4B4C24"/>
+<path d="M174.0,220.0 L170.0,230.0 L166.0,220.0 Z" fill="#4B4C24"/>
+<text x="180.0" y="193.8" font-size="11" text-anchor="start">błąd</text>
+<path d="M270.0,122.9 L390.0,126.5" fill="none" stroke="#4B4C24"/>
+<path d="M380.1,122.2 L390.0,126.5 L379.9,130.2 Z" fill="#4B4C24"/>
+<text x="330.0" y="119.0" font-size="11" text-anchor="middle">samotest OK</text>
+<path d="M462.0,90.0 L462.0,60.0 L558.0,60.0 L558.0,90.0" fill="none" stroke="#4B4C24"/>
+<path d="M562.0,80.0 L558.0,90.0 L554.0,80.0 Z" fill="#4B4C24"/>
+<text x="510.0" y="41.0" font-size="11" text-anchor="middle">brak JOIN_ACK: nowy nonce_n,</text>
+<text x="510.0" y="54.2" font-size="11" text-anchor="middle">odstęp 2 → 30 s + losowy</text>
+<path d="M510.0,170.0 L510.0,340.0" fill="none" stroke="#4B4C24"/>
+<path d="M514.0,330.0 L510.0,340.0 L506.0,330.0 Z" fill="#4B4C24"/>
+<text x="520.0" y="252.2" font-size="11" text-anchor="start">poprawny JOIN_ACK (MIC, echo nonce_n):</text>
+<text x="520.0" y="265.4" font-size="11" text-anchor="start">K_s, sid, start zegara sesji</text>
+<path d="M610.0,380.0 L730.0,380.0" fill="none" stroke="#4B4C24"/>
+<path d="M720.0,376.0 L730.0,380.0 L720.0,384.0 Z" fill="#4B4C24"/>
+<text x="670.0" y="361.1" font-size="11" text-anchor="middle">pierwsza ramka bramki</text>
+<text x="670.0" y="374.2" font-size="11" text-anchor="middle">w nowej sesji</text>
+<path d="M930.0,356.0 L1000.0,356.0 L1000.0,130.0 L630.0,130.0" fill="none" stroke="#4B4C24"/>
+<path d="M640.0,134.0 L630.0,130.0 L640.0,126.0 Z" fill="#4B4C24"/>
+<text x="963.0" y="111.0" font-size="11" text-anchor="middle">utrata nadzoru (3 × T_poll + 1 s),</text>
+<text x="963.0" y="124.2" font-size="11" text-anchor="middle">REKEY albo wiek sesji &gt; 24 h</text>
+<text x="28.0" y="531.9" font-size="11" text-anchor="start">Do pierwszego JOIN_ACK czujnik jest uzbrojony (bezpieczny stan domyślny): lokalna logika „3 impulsy w 2 s” działa także bez bramki.</text>
+</svg>

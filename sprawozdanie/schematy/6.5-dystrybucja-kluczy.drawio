@@ -1,0 +1,84 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="6.5-dystrybucja-kluczy" name="Dystrybucja i przechowywanie kluczy">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="580" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="&lt;b&gt;Laptop administratora: secrets/ (0600, poza repozytorium)&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=none;strokeColor=#77786A;fontSize=12;align=left;verticalAlign=top;dashed=1;spacingTop=4;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="20" width="520" height="500" />
+        </mxCell>
+        <mxCell id="c3" value="tools/gen_pki.py" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#A2A372;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="70" width="210" height="50" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;secrets/pki/&lt;/b&gt;&lt;br&gt;ca.key: nie opuszcza laptopa&lt;br&gt;ca.crt, certyfikaty i klucze:&lt;br&gt;broker, panel, backend, gw-01" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="280" y="55" width="240" height="80" />
+        </mxCell>
+        <mxCell id="c5" value="tools/add_panel_user.py" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#A2A372;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="175" width="210" height="50" />
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;secrets/central/users.json&lt;/b&gt;&lt;br&gt;skróty argon2id haseł panelu" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="280" y="170" width="240" height="60" />
+        </mxCell>
+        <mxCell id="c7" value="tools/provision_node.py" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#A2A372;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="300" width="210" height="50" />
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;secrets/nodes.json&lt;/b&gt;&lt;br&gt;rejestr: K_node, UID, hop_key" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="280" y="260" width="240" height="56" />
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;secrets/nodes/node_0001.h&lt;/b&gt;&lt;br&gt;K_node, K_hop, adres czujnika" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="280" y="335" width="240" height="56" />
+        </mxCell>
+        <mxCell id="c10" value="&lt;b&gt;Kompilacja firmware&lt;/b&gt;&lt;br&gt;cmake --preset Debug -DRG_NODE=0001" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="280" y="440" width="240" height="56" />
+        </mxCell>
+        <mxCell id="c11" value="&lt;b&gt;Centrala (Docker Compose)&lt;/b&gt;&lt;br&gt;ca.crt, broker.*, panel.*, backend.*&lt;br&gt;users.json&lt;br&gt;wolumeny tylko do odczytu" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="70" width="270" height="140" />
+        </mxCell>
+        <mxCell id="c12" value="&lt;b&gt;Bramka: /etc/roller-guard&lt;/b&gt;&lt;br&gt;nodes.json, ca.crt, gw-01.crt/.key&lt;br&gt;konto rg-gw, prawa 0600" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#DCDDC6;strokeColor=#56572A;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="250" width="270" height="80" />
+        </mxCell>
+        <mxCell id="c13" value="&lt;b&gt;Czujnik: pamięć Flash&lt;/b&gt;&lt;br&gt;K_node, K_hop, adres&lt;br&gt;(wkompilowane)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="430" width="270" height="76" />
+        </mxCell>
+        <mxCell id="c14" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c3" target="c4">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c15" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c5" target="c6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c16" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c7" target="c8">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c17" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c7" target="c9">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c18" value="nagłówek C" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=10;startArrow=none;align=left;spacingLeft=6;labelBackgroundColor=none;" edge="1" parent="1" source="c9" target="c10">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c19" value="montowane do kontenerów" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=10;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.17857142857142858;entryDx=0;entryDy=0;" edge="1" parent="1" source="c4" target="c11">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c20" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.9285714285714286;entryDx=0;entryDy=0;" edge="1" parent="1" source="c6" target="c11">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c21" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="c4" target="c12">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="610" y="123" />
+              <mxPoint x="610" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="SSH: tools/deploy_gateway.sh" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=10;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;exitX=1;exitY=0.7142857142857143;exitDx=0;exitDy=0;entryX=0;entryY=0.625;entryDx=0;entryDy=0;" edge="1" parent="1" source="c8" target="c12">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c23" value="SWD: probe-rs download" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=10;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c10" target="c13">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c24" value="UID czujnika (z konsoli) → provision_node.py --uid: przypięcie UID w rejestrze bramki. K_node trafia do czujnika tylko przez SWD i nigdy nie jest nadawany przez radio." style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="530" width="960" height="40" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

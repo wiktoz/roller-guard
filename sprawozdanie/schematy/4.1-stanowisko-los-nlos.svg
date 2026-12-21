@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<text x="28.0" y="35.2" font-size="12" text-anchor="start" font-weight="bold">a) LOS: bezpośrednia widoczność anten</text>
+<rect x="40" y="70" width="200" height="70" rx="10.5" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="140.0" y="94.8" font-size="12" text-anchor="middle" font-weight="bold">Nadajnik (TX)</text>
+<text x="140.0" y="109.2" font-size="12" text-anchor="middle">RFM95W, 868,3 MHz, 14 dBm</text>
+<text x="140.0" y="123.6" font-size="12" text-anchor="middle">ramka 16 B co 500 ms</text>
+<rect x="740" y="70" width="220" height="70" rx="10.5" fill="#DCDDC6" stroke="#56572A"/>
+<text x="850.0" y="94.8" font-size="12" text-anchor="middle" font-weight="bold">Odbiornik (RX)</text>
+<text x="850.0" y="109.2" font-size="12" text-anchor="middle">RPi + RFM95W</text>
+<text x="850.0" y="123.6" font-size="12" text-anchor="middle">measurements/rx.py: RSSI, PER</text>
+<path d="M240.0,105.0 L740.0,105.0" fill="none" stroke="#4B4C24" stroke-dasharray="6 4"/>
+<path d="M730.0,101.0 L740.0,105.0 L730.0,109.0" fill="none" stroke="#4B4C24"/>
+<text x="490.0" y="99.2" font-size="11" text-anchor="middle">propagacja w linii widzenia</text>
+<path d="M240.0,165.0 L740.0,165.0" fill="none" stroke="#4B4C24"/>
+<path d="M730.0,161.0 L740.0,165.0 L730.0,169.0 Z" fill="#4B4C24"/>
+<path d="M250.0,169.0 L240.0,165.0 L250.0,161.0 Z" fill="#4B4C24"/>
+<rect x="381.3" y="156.4" width="217.4" height="17.2" fill="white"/>
+<text x="490.0" y="168.8" font-size="11" text-anchor="middle">d = … m (kolejne punkty pomiarowe)</text>
+<text x="28.0" y="230.2" font-size="12" text-anchor="start" font-weight="bold">b) NLOS: przeszkoda między antenami</text>
+<rect x="40" y="265" width="200" height="70" rx="10.5" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="140.0" y="297.0" font-size="12" text-anchor="middle" font-weight="bold">Nadajnik (TX)</text>
+<text x="140.0" y="311.4" font-size="12" text-anchor="middle">jak w a)</text>
+<rect x="740" y="265" width="220" height="70" rx="10.5" fill="#DCDDC6" stroke="#56572A"/>
+<text x="850.0" y="297.0" font-size="12" text-anchor="middle" font-weight="bold">Odbiornik (RX)</text>
+<text x="850.0" y="311.4" font-size="12" text-anchor="middle">jak w a)</text>
+<path d="M240.0,300.0 L740.0,300.0" fill="none" stroke="#4B4C24" stroke-dasharray="6 4"/>
+<path d="M730.0,296.0 L740.0,300.0 L730.0,304.0" fill="none" stroke="#4B4C24"/>
+<rect x="470" y="245" width="36" height="105" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="520.0" y="263.2" font-size="11" text-anchor="start">przeszkoda</text>
+<text x="520.0" y="276.4" font-size="11" text-anchor="start">(rodzaj, grubość: …)</text>
+<path d="M240.0,375.0 L740.0,375.0" fill="none" stroke="#4B4C24"/>
+<path d="M730.0,371.0 L740.0,375.0 L730.0,379.0 Z" fill="#4B4C24"/>
+<path d="M250.0,379.0 L240.0,375.0 L250.0,371.0 Z" fill="#4B4C24"/>
+<rect x="464.4" y="366.4" width="51.1" height="17.2" fill="white"/>
+<text x="490.0" y="378.8" font-size="11" text-anchor="middle">d = … m</text>
+<text x="28.0" y="419.8" font-size="11" text-anchor="start">Anteny pionowo, na wysokości h = … m. W każdym punkcie seria 100 ramek; RSSI uśredniane w skali liniowej (mW), PER = ramki stracone / nadane.</text>
+</svg>

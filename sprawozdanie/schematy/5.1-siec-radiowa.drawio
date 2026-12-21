@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="5.1-siec-radiowa" name="Architektura sieci radiowej">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="530" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="&lt;b&gt;Centrala&lt;/b&gt;&lt;br&gt;MQTT, TLS 1.3 (mTLS)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="380" y="20" width="200" height="50" />
+        </mxCell>
+        <mxCell id="c3" value="&lt;b&gt;Bramka 0x0000&lt;/b&gt;&lt;br&gt;odpytuje, potwierdza,&lt;br&gt;monitoruje tło RF" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#DCDDC6;strokeColor=#56572A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="380" y="210" width="200" height="80" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;Czujnik 0x0001&lt;/b&gt;&lt;br&gt;Nucleo + RFM95W" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="40" width="170" height="56" />
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;Czujnik 0x0002&lt;/b&gt;&lt;br&gt;(rozbudowa)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="40" width="170" height="56" />
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;Czujnik 0x0003&lt;/b&gt;&lt;br&gt;(rozbudowa)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="400" width="170" height="56" />
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;kolejne czujniki&lt;/b&gt;&lt;br&gt;do 0xFFFE" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="400" width="170" height="56" />
+        </mxCell>
+        <mxCell id="c8" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=block;startFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c3" target="c2">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c9" value="POLL ⇄ STATUS&lt;br&gt;EVENT / TAMPER ⇄ ACK&lt;br&gt;CMD ⇄ ACK" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=10;startArrow=block;startFill=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c4" target="c3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c10" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=block;startFill=1;dashed=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c5" target="c3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c11" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=block;startFill=1;dashed=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c6" target="c3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c12" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=block;startFill=1;dashed=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c7" target="c3">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c13" value="• gwiazda: bramka odpytuje czujniki co T_poll&lt;br&gt;• czujnik sam nadaje tylko zdarzenia&lt;br&gt;• 5 kanałów 868,1–868,5 MHz co 100 kHz&lt;br&gt;• kanał zmienia się co 1 s: AES(K_hop, n) mod 5&lt;br&gt;• kanał spotkań 868,3 MHz: JOIN_ACK&lt;br&gt;• net_id 0x5A, adres bramki 0x0000" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=11;align=left;verticalAlign=middle;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="300" y="385" width="360" height="120" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -24,7 +24,7 @@ void app_main(void)
     rg_selftest_benchmark();
 
     while (1) {
-        /* LED1 = wynik: wolne mruganie OK, szybkie BŁĄD */
+        /* LED1: wolne mruganie = OK, szybkie = błąd */
         HAL_GPIO_TogglePin(LED1_GPIO_Port, LED1_Pin);
         HAL_Delay(ok ? 1000 : 100);
     }

@@ -1,0 +1,524 @@
+Receiving on 868.300 MHz, FSK 50 kb/s. Ctrl+C to stop.
+Plan: [1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 8.0, 9.0, 11.0, 16.0] m. Waiting for series 1 at 1.0 m.
+02:15:58.097  series   1  seq     0  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:15:58.586  series   1  seq     1  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:15:59.083  series   1  seq     2  RSSI    0.0 dBm  channel +0  power 14 dBm
+02:15:59.580  series   1  seq     3  RSSI   -2.5 dBm  channel +0  power 14 dBm
+02:16:00.076  series   1  seq     4  RSSI   -0.5 dBm  channel +0  power 14 dBm
+02:16:00.571  series   1  seq     5  RSSI   -0.5 dBm  channel +0  power 14 dBm
+02:16:01.067  series   1  seq     6  RSSI   -1.5 dBm  channel +0  power 14 dBm
+02:16:01.562  series   1  seq     7  RSSI   -0.5 dBm  channel +0  power 14 dBm
+02:16:02.058  series   1  seq     8  RSSI   -1.0 dBm  channel +0  power 14 dBm
+02:16:02.554  series   1  seq     9  RSSI   -0.5 dBm  channel +0  power 14 dBm
+02:16:03.051  series   1  seq    10  RSSI   -0.5 dBm  channel +0  power 14 dBm
+02:16:03.546  series   1  seq    11  RSSI   -1.5 dBm  channel +0  power 14 dBm
+02:16:04.043  series   1  seq    12  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:04.538  series   1  seq    13  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:05.033  series   1  seq    14  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:05.529  series   1  seq    15  RSSI   -4.5 dBm  channel +0  power 14 dBm
+02:16:06.024  series   1  seq    16  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:06.522  series   1  seq    17  RSSI   -1.0 dBm  channel +0  power 14 dBm
+02:16:07.018  series   1  seq    18  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:07.514  series   1  seq    19  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:08.011  series   1  seq    20  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:08.508  series   1  seq    21  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:09.004  series   1  seq    22  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:09.499  series   1  seq    23  RSSI   -1.5 dBm  channel +0  power 14 dBm
+02:16:09.994  series   1  seq    24  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:10.490  series   1  seq    25  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:10.985  series   1  seq    26  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:11.481  series   1  seq    27  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:11.977  series   1  seq    28  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:12.473  series   1  seq    29  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:12.969  series   1  seq    30  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:13.464  series   1  seq    31  RSSI   -4.5 dBm  channel +0  power 14 dBm
+02:16:13.960  series   1  seq    32  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:14.456  series   1  seq    33  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:14.954  series   1  seq    34  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:15.450  series   1  seq    35  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:15.945  series   1  seq    36  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:16.442  series   1  seq    37  RSSI   -4.5 dBm  channel +0  power 14 dBm
+02:16:16.938  series   1  seq    38  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:17.435  series   1  seq    39  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:17.932  series   1  seq    40  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:16:18.427  series   1  seq    41  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:16:18.924  series   1  seq    42  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:19.420  series   1  seq    43  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:19.917  series   1  seq    44  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:20.412  series   1  seq    45  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:20.909  series   1  seq    46  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:21.405  series   1  seq    47  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:21.900  series   1  seq    48  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:22.397  series   1  seq    49  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:16:22.893  series   1  seq    50  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:16:23.388  series   1  seq    51  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:23.885  series   1  seq    52  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:24.380  series   1  seq    53  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:24.876  series   1  seq    54  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:16:25.373  series   1  seq    55  RSSI   -2.0 dBm  channel +0  power 14 dBm
+02:16:25.869  series   1  seq    56  RSSI   -1.5 dBm  channel +0  power 14 dBm
+02:16:26.366  series   1  seq    57  RSSI   -2.5 dBm  channel +0  power 14 dBm
+02:16:26.862  series   1  seq    58  RSSI   -3.0 dBm  channel +0  power 14 dBm
+02:16:27.359  series   1  seq    59  RSSI   -3.0 dBm  channel +0  power 14 dBm
+02:16:27.855  series   1  seq    60  RSSI   -3.0 dBm  channel +0  power 14 dBm
+02:16:28.353  series   1  seq    61  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:28.848  series   1  seq    62  RSSI   -3.0 dBm  channel +0  power 14 dBm
+02:16:29.343  series   1  seq    63  RSSI   -3.0 dBm  channel +0  power 14 dBm
+02:16:29.839  series   1  seq    64  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:30.334  series   1  seq    65  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:30.829  series   1  seq    66  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:31.327  series   1  seq    67  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:31.823  series   1  seq    68  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:32.320  series   1  seq    69  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:32.816  series   1  seq    70  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:33.311  series   1  seq    71  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:33.807  series   1  seq    72  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:34.303  series   1  seq    73  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:34.800  series   1  seq    74  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:35.296  series   1  seq    75  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:35.793  series   1  seq    76  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:36.288  series   1  seq    77  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:36.783  series   1  seq    78  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:37.279  series   1  seq    79  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:37.775  series   1  seq    80  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:38.270  series   1  seq    81  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:38.768  series   1  seq    82  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:16:39.264  series   1  seq    83  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:39.760  series   1  seq    84  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:40.255  series   1  seq    85  RSSI   -3.0 dBm  channel +0  power 14 dBm
+02:16:40.751  series   1  seq    86  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:16:41.248  series   1  seq    87  RSSI   -2.5 dBm  channel +0  power 14 dBm
+02:16:41.743  series   1  seq    88  RSSI   -3.0 dBm  channel +0  power 14 dBm
+02:16:42.239  series   1  seq    89  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:42.735  series   1  seq    90  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:43.230  series   1  seq    91  RSSI   -4.5 dBm  channel +0  power 14 dBm
+02:16:43.726  series   1  seq    92  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:44.221  series   1  seq    93  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:44.717  series   1  seq    94  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:45.213  series   1  seq    95  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:45.708  series   1  seq    96  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:46.204  series   1  seq    97  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:16:46.701  series   1  seq    98  RSSI   -4.5 dBm  channel +0  power 14 dBm
+02:16:47.197  series   1  seq    99  RSSI   -5.0 dBm  channel +0  power 14 dBm
+
+=== LOS, d = 1.0 m, series 1 ===
+sent: 100   received: 100   CRC errors: 0   lost: 0
+PER: 0.0 %   mean RSSI: -3.37 dBm
+
+Waiting for the series at 1.5 m.
+02:17:16.553  series   2  seq     0  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:17.044  series   2  seq     1  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:17:17.541  series   2  seq     2  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:17:18.038  series   2  seq     3  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:17:18.535  series   2  seq     4  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:17:19.031  series   2  seq     5  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:17:19.526  series   2  seq     6  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:20.022  series   2  seq     7  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:20.519  series   2  seq     8  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:21.015  series   2  seq     9  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:21.512  series   2  seq    10  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:22.008  series   2  seq    11  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:22.504  series   2  seq    12  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:23.002  series   2  seq    13  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:23.497  series   2  seq    14  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:23.993  series   2  seq    15  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:24.491  series   2  seq    16  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:24.988  series   2  seq    17  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:25.484  series   2  seq    18  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:25.980  series   2  seq    19  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:26.476  series   2  seq    20  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:26.973  series   2  seq    21  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:27.469  series   2  seq    22  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:27.966  series   2  seq    23  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:28.463  series   2  seq    24  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:28.959  series   2  seq    25  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:29.455  series   2  seq    26  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:29.951  series   2  seq    27  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:30.446  series   2  seq    28  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:30.943  series   2  seq    29  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:31.440  series   2  seq    30  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:31.936  series   2  seq    31  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:32.433  series   2  seq    32  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:32.929  series   2  seq    33  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:33.427  series   2  seq    34  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:33.923  series   2  seq    35  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:34.419  series   2  seq    36  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:34.915  series   2  seq    37  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:35.411  series   2  seq    38  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:17:35.907  series   2  seq    39  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:36.403  series   2  seq    40  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:36.900  series   2  seq    41  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:37.397  series   2  seq    42  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:37.894  series   2  seq    43  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:38.391  series   2  seq    44  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:38.887  series   2  seq    45  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:17:39.384  series   2  seq    46  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:39.881  series   2  seq    47  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:40.377  series   2  seq    48  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:40.874  series   2  seq    49  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:17:41.370  series   2  seq    50  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:41.866  series   2  seq    51  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:42.363  series   2  seq    52  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:42.859  series   2  seq    53  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:43.355  series   2  seq    54  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:43.851  series   2  seq    55  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:17:44.347  series   2  seq    56  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:44.843  series   2  seq    57  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:45.340  series   2  seq    58  RSSI   -6.0 dBm  channel +0  power 14 dBm
+02:17:45.836  series   2  seq    59  RSSI   -4.5 dBm  channel +0  power 14 dBm
+02:17:46.332  series   2  seq    60  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:46.829  series   2  seq    61  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:17:47.325  series   2  seq    62  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:47.821  series   2  seq    63  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:17:48.318  series   2  seq    64  RSSI   -3.5 dBm  channel +0  power 14 dBm
+02:17:48.813  series   2  seq    65  RSSI   -4.0 dBm  channel +0  power 14 dBm
+02:17:49.309  series   2  seq    66  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:49.806  series   2  seq    67  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:17:50.302  series   2  seq    68  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:50.798  series   2  seq    69  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:51.295  series   2  seq    70  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:51.792  series   2  seq    71  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:52.288  series   2  seq    72  RSSI   -5.0 dBm  channel +0  power 14 dBm
+02:17:52.785  series   2  seq    73  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:53.281  series   2  seq    74  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:53.777  series   2  seq    75  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:54.274  series   2  seq    76  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:54.771  series   2  seq    77  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:55.267  series   2  seq    78  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:55.764  series   2  seq    79  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:56.260  series   2  seq    80  RSSI   -8.0 dBm  channel +0  power 14 dBm
+02:17:56.756  series   2  seq    81  RSSI   -5.5 dBm  channel +0  power 14 dBm
+02:17:57.252  series   2  seq    82  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:57.749  series   2  seq    83  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:58.244  series   2  seq    84  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:17:58.740  series   2  seq    85  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:17:59.238  series   2  seq    86  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:17:59.734  series   2  seq    87  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:18:00.230  series   2  seq    88  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:18:00.727  series   2  seq    89  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:18:01.223  series   2  seq    90  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:18:01.718  series   2  seq    91  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:18:02.213  series   2  seq    92  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:18:02.710  series   2  seq    93  RSSI   -7.0 dBm  channel +0  power 14 dBm
+02:18:03.206  series   2  seq    94  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:18:03.703  series   2  seq    95  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:18:04.199  series   2  seq    96  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:18:04.694  series   2  seq    97  RSSI   -7.5 dBm  channel +0  power 14 dBm
+02:18:05.189  series   2  seq    98  RSSI   -6.5 dBm  channel +0  power 14 dBm
+02:18:05.685  series   2  seq    99  RSSI   -7.0 dBm  channel +0  power 14 dBm
+
+=== LOS, d = 1.5 m, series 2 ===
+sent: 100   received: 100   CRC errors: 0   lost: 0
+PER: 0.0 %   mean RSSI: -6.39 dBm
+
+Waiting for the series at 2.0 m.
+02:19:39.596  series   3  seq     0  RSSI  -20.0 dBm  channel +0  power 14 dBm
+02:19:40.087  series   3  seq     1  RSSI  -25.0 dBm  channel +0  power 14 dBm
+02:19:40.583  series   3  seq     2  RSSI  -27.5 dBm  channel +0  power 14 dBm
+02:19:41.079  series   3  seq     3  RSSI  -26.0 dBm  channel +0  power 14 dBm
+02:19:41.576  series   3  seq     4  RSSI  -25.5 dBm  channel +0  power 14 dBm
+02:19:42.072  series   3  seq     5  RSSI  -24.5 dBm  channel +0  power 14 dBm
+02:19:42.569  series   3  seq     6  RSSI  -24.0 dBm  channel +0  power 14 dBm
+02:19:43.066  series   3  seq     7  RSSI  -21.5 dBm  channel +0  power 14 dBm
+02:19:43.563  series   3  seq     8  RSSI  -19.5 dBm  channel +0  power 14 dBm
+02:19:44.060  series   3  seq     9  RSSI  -17.5 dBm  channel +0  power 14 dBm
+02:19:44.557  series   3  seq    10  RSSI  -17.5 dBm  channel +0  power 14 dBm
+02:19:45.055  series   3  seq    11  RSSI  -15.5 dBm  channel +0  power 14 dBm
+02:19:45.551  series   3  seq    12  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:19:46.047  series   3  seq    13  RSSI  -12.0 dBm  channel +0  power 14 dBm
+02:19:46.543  series   3  seq    14  RSSI  -12.0 dBm  channel +0  power 14 dBm
+02:19:47.038  series   3  seq    15  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:19:47.535  series   3  seq    16  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:19:48.033  series   3  seq    17  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:19:48.528  series   3  seq    18  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:19:49.024  series   3  seq    19  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:19:49.521  series   3  seq    20  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:19:50.017  series   3  seq    21  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:19:50.513  series   3  seq    22  RSSI  -13.5 dBm  channel +0  power 14 dBm
+02:19:51.008  series   3  seq    23  RSSI  -13.0 dBm  channel +0  power 14 dBm
+02:19:51.504  series   3  seq    24  RSSI  -13.5 dBm  channel +0  power 14 dBm
+02:19:52.002  series   3  seq    25  RSSI  -13.5 dBm  channel +0  power 14 dBm
+02:19:52.498  series   3  seq    26  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:19:52.993  series   3  seq    27  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:19:53.489  series   3  seq    28  RSSI  -13.5 dBm  channel +0  power 14 dBm
+02:19:53.986  series   3  seq    29  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:19:54.482  series   3  seq    30  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:19:54.979  series   3  seq    31  RSSI  -12.0 dBm  channel +0  power 14 dBm
+02:19:55.476  series   3  seq    32  RSSI  -12.0 dBm  channel +0  power 14 dBm
+02:19:55.974  series   3  seq    33  RSSI  -12.0 dBm  channel +0  power 14 dBm
+02:19:56.470  series   3  seq    34  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:19:56.967  series   3  seq    35  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:19:57.464  series   3  seq    36  RSSI  -13.0 dBm  channel +0  power 14 dBm
+02:19:57.961  series   3  seq    37  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:19:58.457  series   3  seq    38  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:19:58.952  series   3  seq    39  RSSI  -12.0 dBm  channel +0  power 14 dBm
+02:19:59.449  series   3  seq    40  RSSI  -12.0 dBm  channel +0  power 14 dBm
+02:19:59.945  series   3  seq    41  RSSI  -13.0 dBm  channel +0  power 14 dBm
+02:20:00.441  series   3  seq    42  RSSI  -13.0 dBm  channel +0  power 14 dBm
+02:20:00.939  series   3  seq    43  RSSI  -11.5 dBm  channel +0  power 14 dBm
+02:20:01.435  series   3  seq    44  RSSI  -15.5 dBm  channel +0  power 14 dBm
+02:20:01.931  series   3  seq    45  RSSI  -14.5 dBm  channel +0  power 14 dBm
+02:20:02.428  series   3  seq    46  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:20:02.923  series   3  seq    47  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:20:03.418  series   3  seq    48  RSSI  -13.0 dBm  channel +0  power 14 dBm
+02:20:03.915  series   3  seq    49  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:20:04.410  series   3  seq    50  RSSI  -12.5 dBm  channel +0  power 14 dBm
+02:20:04.906  series   3  seq    51  RSSI  -28.5 dBm  channel +0  power 14 dBm
+02:20:05.402  series   3  seq    52  RSSI  -21.5 dBm  channel +0  power 14 dBm
+02:20:05.898  series   3  seq    53  RSSI  -16.0 dBm  channel +0  power 14 dBm
+02:20:06.394  series   3  seq    54  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:20:06.891  series   3  seq    55  RSSI  -17.5 dBm  channel +0  power 14 dBm
+02:20:07.387  series   3  seq    56  RSSI  -18.5 dBm  channel +0  power 14 dBm
+02:20:07.884  series   3  seq    57  RSSI  -15.5 dBm  channel +0  power 14 dBm
+02:20:08.381  series   3  seq    58  RSSI  -17.0 dBm  channel +0  power 14 dBm
+02:20:08.877  series   3  seq    59  RSSI  -17.0 dBm  channel +0  power 14 dBm
+02:20:09.372  series   3  seq    60  RSSI  -10.5 dBm  channel +0  power 14 dBm
+02:20:09.868  series   3  seq    61  RSSI  -21.0 dBm  channel +0  power 14 dBm
+02:20:10.364  series   3  seq    62  RSSI  -34.0 dBm  channel +0  power 14 dBm
+02:20:10.861  series   3  seq    63  RSSI  -28.5 dBm  channel +0  power 14 dBm
+02:20:11.357  series   3  seq    64  RSSI  -20.0 dBm  channel +0  power 14 dBm
+02:20:11.854  series   3  seq    65  RSSI  -16.5 dBm  channel +0  power 14 dBm
+02:20:12.350  series   3  seq    66  RSSI  -20.5 dBm  channel +0  power 14 dBm
+02:20:12.847  series   3  seq    67  RSSI  -17.0 dBm  channel +0  power 14 dBm
+02:20:13.342  series   3  seq    68  RSSI  -24.0 dBm  channel +0  power 14 dBm
+02:20:13.840  series   3  seq    69  RSSI  -22.0 dBm  channel +0  power 14 dBm
+02:20:14.335  series   3  seq    70  RSSI  -20.0 dBm  channel +0  power 14 dBm
+02:20:14.831  series   3  seq    71  RSSI  -21.0 dBm  channel +0  power 14 dBm
+02:20:15.327  series   3  seq    72  RSSI  -18.0 dBm  channel +0  power 14 dBm
+02:20:15.824  series   3  seq    73  RSSI  -20.0 dBm  channel +0  power 14 dBm
+02:20:16.320  series   3  seq    74  RSSI  -21.5 dBm  channel +0  power 14 dBm
+02:20:16.816  series   3  seq    75  RSSI  -23.0 dBm  channel +0  power 14 dBm
+02:20:17.311  series   3  seq    76  RSSI  -23.0 dBm  channel +0  power 14 dBm
+02:20:17.808  series   3  seq    77  RSSI  -29.0 dBm  channel +0  power 14 dBm
+02:20:18.304  series   3  seq    78  RSSI  -17.5 dBm  channel +0  power 14 dBm
+02:20:18.801  series   3  seq    79  RSSI  -18.5 dBm  channel +0  power 14 dBm
+02:20:19.298  series   3  seq    80  RSSI  -20.0 dBm  channel +0  power 14 dBm
+02:20:19.796  series   3  seq    81  RSSI  -20.0 dBm  channel +0  power 14 dBm
+02:20:20.293  series   3  seq    82  RSSI  -18.0 dBm  channel +0  power 14 dBm
+02:20:20.789  series   3  seq    83  RSSI  -23.5 dBm  channel +0  power 14 dBm
+02:20:21.285  series   3  seq    84  RSSI  -42.5 dBm  channel +0  power 14 dBm
+02:20:21.781  series   3  seq    85  RSSI  -23.5 dBm  channel +0  power 14 dBm
+02:20:22.277  series   3  seq    86  RSSI  -18.5 dBm  channel +0  power 14 dBm
+02:20:22.773  series   3  seq    87  RSSI  -20.5 dBm  channel +0  power 14 dBm
+02:20:23.270  series   3  seq    88  RSSI  -13.0 dBm  channel +0  power 14 dBm
+02:20:23.766  series   3  seq    89  RSSI  -17.0 dBm  channel +0  power 14 dBm
+02:20:24.262  series   3  seq    90  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:20:24.758  series   3  seq    91  RSSI  -17.5 dBm  channel +0  power 14 dBm
+02:20:25.254  series   3  seq    92  RSSI  -23.0 dBm  channel +0  power 14 dBm
+02:20:25.750  series   3  seq    93  RSSI  -16.0 dBm  channel +0  power 14 dBm
+02:20:26.247  series   3  seq    94  RSSI  -21.5 dBm  channel +0  power 14 dBm
+02:20:26.743  series   3  seq    95  RSSI  -13.5 dBm  channel +0  power 14 dBm
+02:20:27.240  series   3  seq    96  RSSI  -14.0 dBm  channel +0  power 14 dBm
+02:20:27.736  series   3  seq    97  RSSI  -20.0 dBm  channel +0  power 14 dBm
+02:20:28.233  series   3  seq    98  RSSI  -26.0 dBm  channel +0  power 14 dBm
+02:20:28.730  series   3  seq    99  RSSI  -13.5 dBm  channel +0  power 14 dBm
+
+=== LOS, d = 2.0 m, series 3 ===
+sent: 100   received: 100   CRC errors: 0   lost: 0
+PER: 0.0 %   mean RSSI: -15.13 dBm
+
+Waiting for the series at 3.0 m.
+03:14:21.351  series   1  seq     0  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:21.839  series   1  seq     1  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:22.337  series   1  seq     2  RSSI   -1.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:22.833  series   1  seq     3  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:23.328  series   1  seq     4  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:23.823  series   1  seq     5  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:24.321  series   1  seq     6  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:24.818  series   1  seq     7  RSSI   -2.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:25.314  series   1  seq     8  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:25.810  series   1  seq     9  RSSI   -2.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:26.306  series   1  seq    10  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:26.802  series   1  seq    11  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:27.298  series   1  seq    12  RSSI   -2.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:27.794  series   1  seq    13  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:28.289  series   1  seq    14  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:28.785  series   1  seq    15  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:29.280  series   1  seq    16  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:29.776  series   1  seq    17  RSSI   -2.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:30.272  series   1  seq    18  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:30.767  series   1  seq    19  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:31.262  series   1  seq    20  RSSI   -2.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:31.757  series   1  seq    21  RSSI   -2.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:32.253  series   1  seq    22  RSSI   -2.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:32.748  series   1  seq    23  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:33.243  series   1  seq    24  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:33.740  series   1  seq    25  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:34.235  series   1  seq    26  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:34.730  series   1  seq    27  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:35.226  series   1  seq    28  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:35.722  series   1  seq    29  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:36.218  series   1  seq    30  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:36.714  series   1  seq    31  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:37.210  series   1  seq    32  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:37.706  series   1  seq    33  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:38.201  series   1  seq    34  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:38.696  series   1  seq    35  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:39.194  series   1  seq    36  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:39.691  series   1  seq    37  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:40.187  series   1  seq    38  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:40.684  series   1  seq    39  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:41.181  series   1  seq    40  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:41.677  series   1  seq    41  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:42.173  series   1  seq    42  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:42.668  series   1  seq    43  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:43.164  series   1  seq    44  RSSI   -2.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:43.659  series   1  seq    45  RSSI   -2.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:44.154  series   1  seq    46  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:44.652  series   1  seq    47  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:45.148  series   1  seq    48  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:45.643  series   1  seq    49  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:46.139  series   1  seq    50  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:46.635  series   1  seq    51  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:47.130  series   1  seq    52  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:47.628  series   1  seq    53  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:48.123  series   1  seq    54  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:48.620  series   1  seq    55  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:49.116  series   1  seq    56  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:49.613  series   1  seq    57  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:50.110  series   1  seq    58  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:50.607  series   1  seq    59  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:51.103  series   1  seq    60  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:51.599  series   1  seq    61  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:52.095  series   1  seq    62  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:52.591  series   1  seq    63  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:53.086  series   1  seq    64  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:53.583  series   1  seq    65  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:54.080  series   1  seq    66  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:54.576  series   1  seq    67  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:55.072  series   1  seq    68  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:55.568  series   1  seq    69  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:56.063  series   1  seq    70  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:56.560  series   1  seq    71  RSSI   -5.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:57.057  series   1  seq    72  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:57.552  series   1  seq    73  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:58.047  series   1  seq    74  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:58.543  series   1  seq    75  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:59.040  series   1  seq    76  RSSI   -5.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:14:59.536  series   1  seq    77  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:00.031  series   1  seq    78  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:00.526  series   1  seq    79  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:01.023  series   1  seq    80  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:01.518  series   1  seq    81  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:02.013  series   1  seq    82  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:02.511  series   1  seq    83  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:03.007  series   1  seq    84  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:03.503  series   1  seq    85  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:03.999  series   1  seq    86  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:04.495  series   1  seq    87  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:04.990  series   1  seq    88  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:05.487  series   1  seq    89  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:05.983  series   1  seq    90  RSSI   -4.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:06.478  series   1  seq    91  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:06.976  series   1  seq    92  RSSI   -2.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:07.471  series   1  seq    93  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:07.966  series   1  seq    94  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:08.462  series   1  seq    95  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:08.958  series   1  seq    96  RSSI   -3.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:09.453  series   1  seq    97  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:09.951  series   1  seq    98  RSSI   -4.0 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+03:15:10.447  series   1  seq    99  RSSI   -3.5 dBm  channel +0  power 14 dBm
+series 1 is outside the plan, ignored
+Not measured: [3.0, 4.0, 6.0, 8.0, 9.0, 11.0, 16.0] m
+Receiving on 868.300 MHz, FSK 50 kb/s. Ctrl+C to stop.
+Plan: [3.0, 4.0, 6.0, 8.0, 9.0, 11.0, 16.0] m. Waiting for series 1 at 3.0 m.
+Not measured: [3.0, 4.0, 6.0, 8.0, 9.0, 11.0, 16.0] m

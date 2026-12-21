@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="180.00000000002728" y="50" width="720.0000000000273" height="150" rx="0.0" fill="#FFFFFF" stroke="#A2A372" stroke-dasharray="6 4"/>
+<text x="540.0" y="65.0" font-size="11" text-anchor="middle" font-weight="bold">podpasmo 868,0–868,6 MHz: 25 mW ERP, cykl pracy ≤ 1 %</text>
+<rect x="245.00000000005457" y="105" width="110" height="70" rx="0.0" fill="#F2F2EA" stroke="#77786A"/>
+<text x="300.0" y="137.2" font-size="11" text-anchor="middle" font-weight="bold">k = 0</text>
+<text x="300.0" y="150.4" font-size="11" text-anchor="middle">868,1 MHz</text>
+<text x="300.0" y="189.5" font-size="10" text-anchor="middle">±2 kanały</text>
+<rect x="365.00000000008185" y="105" width="110" height="70" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="420.0" y="137.2" font-size="11" text-anchor="middle" font-weight="bold">k = 1</text>
+<text x="420.0" y="150.4" font-size="11" text-anchor="middle">868,2 MHz</text>
+<text x="420.0" y="189.5" font-size="10" text-anchor="middle">±1 kanał</text>
+<rect x="485.00000000010914" y="105" width="110" height="70" rx="0.0" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="540.0" y="137.2" font-size="11" text-anchor="middle" font-weight="bold">k = 2</text>
+<text x="540.0" y="150.4" font-size="11" text-anchor="middle">868,3 MHz</text>
+<text x="540.0" y="189.5" font-size="10" text-anchor="middle">kanał użyteczny f₀</text>
+<rect x="605.0" y="105" width="110" height="70" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="660.0" y="137.2" font-size="11" text-anchor="middle" font-weight="bold">k = 3</text>
+<text x="660.0" y="150.4" font-size="11" text-anchor="middle">868,4 MHz</text>
+<text x="660.0" y="189.5" font-size="10" text-anchor="middle">±1 kanał</text>
+<rect x="725.0000000000273" y="105" width="110" height="70" rx="0.0" fill="#F2F2EA" stroke="#77786A"/>
+<text x="780.0" y="137.2" font-size="11" text-anchor="middle" font-weight="bold">k = 4</text>
+<text x="780.0" y="150.4" font-size="11" text-anchor="middle">868,5 MHz</text>
+<text x="780.0" y="189.5" font-size="10" text-anchor="middle">±2 kanały</text>
+<path d="M540.0,92.0 L660.0,92.0" fill="none" stroke="#4B4C24"/>
+<path d="M650.0,88.0 L660.0,92.0 L650.0,96.0 Z" fill="#4B4C24"/>
+<path d="M550.0,96.0 L540.0,92.0 L550.0,88.0 Z" fill="#4B4C24"/>
+<text x="600.0" y="86.5" font-size="10" text-anchor="middle">100 kHz</text>
+<path d="M60.0,220.0 L1030.0,220.0" fill="none" stroke="#4B4C24"/>
+<path d="M1020.0,216.0 L1030.0,220.0 L1020.0,224.0 Z" fill="#4B4C24"/>
+<path d="M60.0,215.0 L60.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="60.0" y="239.5" font-size="10" text-anchor="middle">867,9</text>
+<path d="M180.0,215.0 L180.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="180.0" y="239.5" font-size="10" text-anchor="middle">868,0</text>
+<path d="M300.0,215.0 L300.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="300.0" y="239.5" font-size="10" text-anchor="middle">868,1</text>
+<path d="M420.0,215.0 L420.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="420.0" y="239.5" font-size="10" text-anchor="middle">868,2</text>
+<path d="M540.0,215.0 L540.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="540.0" y="239.5" font-size="10" text-anchor="middle">868,3</text>
+<path d="M660.0,215.0 L660.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="660.0" y="239.5" font-size="10" text-anchor="middle">868,4</text>
+<path d="M780.0,215.0 L780.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="780.0" y="239.5" font-size="10" text-anchor="middle">868,5</text>
+<path d="M900.0,215.0 L900.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="900.0" y="239.5" font-size="10" text-anchor="middle">868,6</text>
+<path d="M1020.0,215.0 L1020.0,225.0" fill="none" stroke="#4B4C24"/>
+<text x="1020.0" y="239.5" font-size="10" text-anchor="middle">868,7</text>
+<text x="1040.0" y="255.5" font-size="10" text-anchor="middle">f [MHz]</text>
+<text x="68.0" y="291.8" font-size="11" text-anchor="start">Szerokość zajmowana FSK (reguła Carsona): 2 × (25 kHz + 25 kHz) = 100 kHz, równa odstępowi kanałów. Kanał 2 (868,3 MHz) to kanał spotkań (JOIN_ACK) i praca bez skakania.</text>
+</svg>

@@ -1,0 +1,3 @@
+time,label,distance_m,series,sent,received,crc_errors,lost,per,rssi_mean_dBm,rssi_min_dBm,rssi_max_dBm,scan_m2_dBm,scan_m1_dBm,scan_0_dBm,scan_p1_dBm,scan_p2_dBm,note
+2026-12-15T07:05:51,NLOS_daleko,30.0,3,100,100,0,0,0.0000,-46.48,-50.0,-45.0,,,,,,
+2026-12-15T07:07:05,NLOS_daleko,45.0,4,100,99,0,1,0.0100,-67.92,-72.5,-61.0,,,,,,

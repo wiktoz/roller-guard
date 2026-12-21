@@ -71,12 +71,8 @@ static void radio_unlock(void)
 /* ------------------------------------------------------------------ przerwania (kontekst ISR) */
 
 /* Restart odbiornika z przywróceniem pełnego wzmocnienia LNA (wołać pod radio_lock()).
- *
- * Automatyczne AGC SX1276 (tryb FSK) ustawia wzmocnienie LNA przy wykryciu preambuły i NIE wraca do G1
- * ani przy restarcie bitem RestartRx, ani przy przejściu w standby. Po jednej silnej ramce (płytki obok
- * siebie albo nadajnik atakującego przy antenie) odbiornik zostawał na G6, czyli o ~48 dB mniej czuły,
- * aż do następnego zapisu RegLna. Wynik: zawyżone tło (-65 zamiast -100 dBm) i "głuchy" odbiornik.
- * Potwierdzone pomiarem na bramce (RegLna 0xC3 po ramce, 0x23 po zapisie). */
+ * AGC w SX1276 (FSK) nie wraca samo do G1: po silnej ramce odbiornik zostaje ok. 48 dB mniej czuły,
+ * dopóki nie zapisze się RegLna. */
 static void rx_restart_locked(void)
 {
     Radio.Standby();
@@ -112,7 +108,7 @@ static void on_tx_timeout(void) { tx_timeout = true; }
 
 int rg_radio_init(void)
 {
-    BoardInitMcu();                     /* RTC + SPI1 + piny radia */
+    BoardInitMcu();
 
     events.TxDone = on_tx_done;
     events.TxTimeout = on_tx_timeout;
@@ -231,10 +227,8 @@ bool rg_radio_send_on(uint8_t k, const uint8_t *frame, uint8_t len)
     while (!tx_done && !tx_timeout && HAL_GetTick() - t0 < TX_WAIT_MS) {
     }
 
-    /* Po nadaniu tylko Rx(0), bez rx_restart_locked(): sekwencja TX -> Standby -> RX w tej bibliotece
-     * gubiła odpowiedź bramki przychodzącą ~40 ms później (6/6 JOIN_ACK utraconych w teście, POLL-e
-     * w innych chwilach dochodziły). LNA nie wymaga tu resetu: każdą odebraną ramkę kończy
-     * rx_restart_locked() w rg_radio_receive(), a strażnik w rg_radio_poll_noise() łapie resztę. */
+    /* Po nadaniu tylko Rx(0): pełny restart (TX -> Standby -> RX) gubił odpowiedź bramki, która
+     * przychodzi ok. 40 ms później. LNA przywraca rg_radio_receive() i strażnik w rg_radio_poll_noise(). */
     radio_lock();
     Radio.Rx(0);                        /* z powrotem do odbioru ciągłego */
     radio_unlock();

@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="5.5c-sekwencja-zdarzenie" name="Sekwencja: zdarzenie z potwierdzeniem">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1060" pageHeight="750" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="Czujnik" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="20" width="160" height="710" />
+        </mxCell>
+        <mxCell id="c3" value="Bramka" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#DCDDC6;strokeColor=#56572A;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="20" width="160" height="710" />
+        </mxCell>
+        <mxCell id="c4" value="Centrala" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="20" width="160" height="710" />
+        </mxCell>
+        <mxCell id="c5" value="B1: impulsy, 300 ms ciszy → EVENT id=7" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;align=left;spacingLeft=6;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="120" y="80" />
+            <mxPoint as="targetPoint" x="120" y="104" />
+            <Array as="points">
+              <mxPoint x="150" y="80" />
+              <mxPoint x="150" y="104" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" value="DATA{EVENT id=7: 3 impulsy, czas pierwszego, odstępy}" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="120" y="155" />
+            <mxPoint as="targetPoint" x="450" y="155" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c7" value="DATA{ACK event_id=7}, ≥ 30 ms po ramce" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="450" y="205" />
+            <mxPoint as="targetPoint" x="120" y="205" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" value="MQTT: node/0001/event (czasy bezwzględne)" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="450" y="255" />
+            <mxPoint as="targetPoint" x="780" y="255" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9" value="analiza: 3 impulsy w 2 s&lt;br&gt;→ alarm intrusion_fast" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;align=left;spacingLeft=6;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="780" y="275" />
+            <mxPoint as="targetPoint" x="780" y="299" />
+            <Array as="points">
+              <mxPoint x="810" y="275" />
+              <mxPoint x="810" y="299" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" value="opt" style="shape=umlFrame;pointerEvents=0;width=44;height=20;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#ffffff;strokeColor=#77786A;fontSize=11;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="335" width="900" height="355" />
+        </mxCell>
+        <mxCell id="c11" value="[łącze zagłuszane w chwili zdarzenia]" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="92" y="336" width="840" height="18" />
+        </mxCell>
+        <mxCell id="c12" value="DATA{EVENT id=8}: zagłuszona" style="html=1;rounded=0;endArrow=cross;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="120" y="400" />
+            <mxPoint as="targetPoint" x="367.5" y="400" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c13" value="3 ponowienia (losowe odstępy): zagłuszone" style="html=1;rounded=0;endArrow=cross;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="120" y="445" />
+            <mxPoint as="targetPoint" x="367.5" y="445" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c14" value="id=8 zostaje w buforze, flaga PENDING" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;align=left;spacingLeft=6;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="120" y="470" />
+            <mxPoint as="targetPoint" x="120" y="494" />
+            <Array as="points">
+              <mxPoint x="150" y="470" />
+              <mxPoint x="150" y="494" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c15" value="DATA{POLL}" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="450" y="550" />
+            <mxPoint as="targetPoint" x="120" y="550" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c16" value="DATA{EVENT id=8}, flagi: RESPONSE | PENDING" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="120" y="590" />
+            <mxPoint as="targetPoint" x="450" y="590" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c17" value="DATA{ACK event_id=8}" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="450" y="630" />
+            <mxPoint as="targetPoint" x="120" y="630" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c18" value="MQTT: node/0001/event (via_poll: true)" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="450" y="670" />
+            <mxPoint as="targetPoint" x="780" y="670" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

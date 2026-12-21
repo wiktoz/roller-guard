@@ -18,7 +18,7 @@ done
 STAGE=$(ssh $SSH_OPTS "$TARGET" mktemp -d)
 trap 'ssh $SSH_OPTS "$TARGET" "rm -rf $STAGE" >/dev/null 2>&1 || true' ERR    # bez sekretów w /tmp po błędzie
 echo ">> kopiuję kod do $TARGET:$STAGE"
-# tar zamiast rsync: rsync z macOS (openrsync) potrafił po cichu pominąć zmienione pliki.
+# tar zamiast rsync: rsync z macOS (openrsync) potrafi pominąć zmienione pliki.
 export COPYFILE_DISABLE=1                   # bez plików ._* z macOS
 TAR_OPTS=(--no-xattrs --no-mac-metadata)
 [[ $(tar --version) == *bsdtar* ]] || TAR_OPTS=()
@@ -28,8 +28,7 @@ tar -C "$ROOT/secrets" "${TAR_OPTS[@]}" -czf - nodes.json pki/ca.crt "pki/$GW.cr
     | ssh $SSH_OPTS "$TARGET" "tar -xzf - -C $STAGE && mv $STAGE/pki/* $STAGE/ && rmdir $STAGE/pki"
 
 echo ">> instaluję (sudo)"
-# Instalator idzie na RPi jako plik, a sudo dostaje terminal (ssh -t) i może zapytać o hasło.
-# Wcześniej skrypt szedł do "sudo bash -s" przez stdin i sudo nie miało skąd czytać hasła.
+# Instalator idzie na RPi jako plik, żeby sudo dostało terminal (ssh -t) i mogło zapytać o hasło.
 ssh $SSH_OPTS "$TARGET" "cat > $STAGE/install.sh" <<REMOTE
 set -euo pipefail
 id rg-gw >/dev/null 2>&1 || useradd --system --no-create-home --shell /usr/sbin/nologin rg-gw
