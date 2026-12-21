@@ -265,8 +265,8 @@ class Gateway:
             return
         k_s, sid = crypto.derive_session(entry.key, entry.addr, req.nonce_n, nonce_g)
         link.pending = Session(k_s, sid, ADDR_GATEWAY, entry.addr, started_at=t_end)
-        # Pierwsze odpytanie dopiero po T_poll: czujnik zaraz po JOIN_ACK wysyła STATUS, a POLL
-        # nadany w tej samej chwili zderzał się z nim (łącze półdupleksowe; test na sprzęcie).
+        # Pierwsze odpytanie dopiero po T_poll: czujnik zaraz po JOIN_ACK wysyła STATUS
+        # i POLL w tej samej chwili zderzyłby się z nim (łącze półdupleksowe).
         link.next_poll = self.clock() + self.cfg.poll_interval_s
         link.poll_out = None
         link.stats["joins"] += 1
@@ -386,9 +386,8 @@ class Gateway:
 
     def send(self, link, s, msg, now, reply_to=None):
         if reply_to is not None:
-            # Odpowiedź na ramkę węzła najwcześniej RG_REPLY_DELAY_MS po niej. Węzeł po nadaniu potrzebuje
-            # chwili, zanim znów odbiera: na sprzęcie ACK wysłane po kilku ms ginęły prawie wszystkie, a
-            # JOIN_ACK po 2 ms co trzeci (po 30 ms: 100 %). docs/02-protokol.md, rozdz. 8.2.
+            # Odpowiedź najwcześniej RG_REPLY_DELAY_MS po ramce węzła: węzeł potrzebuje chwili,
+            # zanim po nadaniu znów odbiera (docs/02-protokol.md, rozdz. 8.2).
             wait = reply_to + REPLY_DELAY_MS / 1000 - self.clock()
             if wait > 0:
                 self.sleep(wait)

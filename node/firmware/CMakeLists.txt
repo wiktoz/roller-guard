@@ -83,11 +83,10 @@ target_include_directories(rfm95 PUBLIC ${RFM95_DIR} ${RFM95_DIR}/sx1276)
 target_link_libraries(rfm95 PUBLIC stm32cubemx)
 
 # ---------------------------------------------------------------------------
-# Sterowniki HAL dla bezpieczeństwa (AES, HASH, RNG). Dodane poza CubeMX, bo
-# cmake/stm32cubemx/ jest generowany; regeneracja CubeMX ich nie usunie.
-# UWAGA: regeneracja CubeMX nadpisuje Core/Inc/stm32u5xx_hal_conf.h
-# (HAL_CRYP/HASH/RNG_MODULE_ENABLED) i stm32u5xx_nucleo_conf.h (USE_COM_LOG,
-# USE_BSP_COM_FEATURE) - po regeneracji trzeba je włączyć ponownie.
+# Sterowniki HAL: AES, HASH, RNG (dodane tutaj, bo cmake/stm32cubemx/ jest generowany).
+# Po regeneracji w CubeMX trzeba ponownie włączyć HAL_CRYP/HASH/RNG_MODULE_ENABLED
+# w Core/Inc/stm32u5xx_hal_conf.h oraz USE_COM_LOG i USE_BSP_COM_FEATURE
+# w stm32u5xx_nucleo_conf.h.
 # ---------------------------------------------------------------------------
 set(HAL_SRC ${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32U5xx_HAL_Driver/Src)
 target_sources(STM32_Drivers PRIVATE
@@ -100,7 +99,7 @@ target_sources(STM32_Drivers PRIVATE
 )
 
 # ---------------------------------------------------------------------------
-# Moduły Roller Guard (modules/) + wspólne nagłówki protokołu (../../common)
+# Moduły Roller Guard (modules/) i wspólne nagłówki (common/)
 # ---------------------------------------------------------------------------
 set(RG_COMMON_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../../common)
 add_library(rg_core OBJECT
@@ -114,8 +113,7 @@ target_link_libraries(rg_core PUBLIC stm32cubemx)
 target_compile_options(rg_core PRIVATE -Wall -Wextra)
 
 # ---------------------------------------------------------------------------
-# add_app(<nazwa> [moduły...])
-# Buduje program <nazwa>.elf z apps/<nazwa>.c + podanych modułów + bazy z CubeMX
+# add_app(<nazwa> [moduły...]): program <nazwa>.elf z apps/<nazwa>.c i podanych modułów
 # ---------------------------------------------------------------------------
 function(add_app name)
     add_executable(${name} apps/${name}.c ${ARGN})
@@ -126,18 +124,27 @@ function(add_app name)
         stm32cubemx                    # include + #define
         ${TOOLCHAIN_LINK_LIBRARIES}    # biblioteki z ustawień kompilatora
     )
-    target_link_options(${name} PRIVATE -Wl,-Map=${name}.map)   # osobna mapa pamięci dla każdego programu
+    target_link_options(${name} PRIVATE -Wl,-Map=${name}.map)
 endfunction()
 
 add_app(lab_blink)
 add_app(lab_radio_tx)
 target_link_libraries(lab_radio_tx PRIVATE rfm95)
+add_app(lab_hello)
+target_link_libraries(lab_hello PRIVATE rfm95)
+target_compile_options(lab_hello PRIVATE -Wall -Wextra)
+add_app(lab_meas modules/console.c modules/sensor.c)
+target_link_libraries(lab_meas PRIVATE rfm95)
+target_compile_options(lab_meas PRIVATE -Wall -Wextra)
+# -DJAM_CHANNEL=k: stały kanał zakłócacza w lab_meas
+if(DEFINED JAM_CHANNEL)
+    target_compile_definitions(lab_meas PRIVATE JAM_CHANNEL=${JAM_CHANNEL})
+endif()
 add_app(lab_selftest)
 target_link_libraries(lab_selftest PRIVATE rg_core)
 
 # ---------------------------------------------------------------------------
-# roller_node: właściwy czujnik. Klucz i adres węzła z secrets/nodes/node_<RG_NODE>.h
-# (tools/provision_node.py). Bez tego pliku cel nie jest tworzony, reszta się buduje.
+# roller_node: czujnik. Adres i klucze z secrets/nodes/node_<RG_NODE>.h (tools/provision_node.py).
 #   cmake --preset Debug -DRG_NODE=0001
 # ---------------------------------------------------------------------------
 set(RG_NODE "0001" CACHE STRING "Adres węzła (4 znaki hex), dla którego budujemy roller_node")

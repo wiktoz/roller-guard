@@ -40,8 +40,9 @@ def main():
             if got:
                 data, ok, rssi = got
                 good, bad = good + ok, bad + (not ok)
+                text = "".join(chr(b) if 32 <= b < 127 else "." for b in data)    # np. HELLO-ROLLER z lab_radio_tx
                 print(f"{time.strftime('%H:%M:%S')} {len(data)} B, CRC {'OK' if ok else 'BŁĄD'}, "
-                      f"rssi {rssi:.0f} dBm, nagłówek {data[:4].hex()}", flush=True)
+                      f"rssi {rssi:.0f} dBm, nagłówek {data[:4].hex()}, tekst \"{text}\"", flush=True)
     finally:
         dev.close()
     print(f"kanał {args.channel}, strażnik preambuły {'nie' if guard is None else 'tak'}: ramek {good}, "

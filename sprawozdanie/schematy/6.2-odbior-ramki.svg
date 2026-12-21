@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="710" viewBox="0 0 880 710" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="200" y="40" width="330" height="44" rx="6.6" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="365.0" y="65.8" font-size="11" text-anchor="middle">długość 44 B, net_id, wersja, klasa, ttl ≤ 2</text>
+<rect x="600" y="44" width="240" height="36" rx="5.4" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="65.8" font-size="11" text-anchor="middle">odrzucenie: format / obca sieć</text>
+<path d="M530.0,62.0 L600.0,62.0" fill="none" stroke="#4B4C24"/>
+<path d="M590.0,58.0 L600.0,62.0 L590.0,66.0 Z" fill="#4B4C24"/>
+<text x="565.0" y="56.5" font-size="10" text-anchor="middle">nie</text>
+<rect x="200" y="112" width="330" height="44" rx="6.6" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="365.0" y="137.8" font-size="11" text-anchor="middle">src i dst pasują do sesji</text>
+<rect x="600" y="116" width="240" height="36" rx="5.4" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="137.8" font-size="11" text-anchor="middle">odrzucenie: sesja</text>
+<path d="M530.0,134.0 L600.0,134.0" fill="none" stroke="#4B4C24"/>
+<path d="M590.0,130.0 L600.0,134.0 L590.0,138.0 Z" fill="#4B4C24"/>
+<text x="565.0" y="128.5" font-size="10" text-anchor="middle">nie</text>
+<rect x="200" y="184" width="330" height="44" rx="6.6" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="365.0" y="209.8" font-size="11" text-anchor="middle">sid: bieżąca albo oczekująca sesja</text>
+<rect x="600" y="188" width="240" height="36" rx="5.4" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="209.8" font-size="11" text-anchor="middle">odrzucenie: sesja</text>
+<path d="M530.0,206.0 L600.0,206.0" fill="none" stroke="#4B4C24"/>
+<path d="M590.0,202.0 L600.0,206.0 L590.0,210.0 Z" fill="#4B4C24"/>
+<text x="565.0" y="200.5" font-size="10" text-anchor="middle">nie</text>
+<rect x="200" y="256" width="330" height="44" rx="6.6" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="365.0" y="281.8" font-size="11" text-anchor="middle">fcnt &gt; ostatnio przyjęty</text>
+<rect x="600" y="260" width="240" height="36" rx="5.4" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="281.8" font-size="11" text-anchor="middle">odrzucenie: powtórzenie (replay)</text>
+<path d="M530.0,278.0 L600.0,278.0" fill="none" stroke="#4B4C24"/>
+<path d="M590.0,274.0 L600.0,278.0 L590.0,282.0 Z" fill="#4B4C24"/>
+<text x="565.0" y="272.5" font-size="10" text-anchor="middle">nie</text>
+<rect x="200" y="328" width="330" height="44" rx="6.6" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="365.0" y="353.8" font-size="11" text-anchor="middle">MIC poprawny → odszyfrowanie (AES-128-CCM)</text>
+<rect x="600" y="332" width="240" height="36" rx="5.4" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="353.8" font-size="11" text-anchor="middle">odrzucenie: uwierzytelnienie (MIC)</text>
+<path d="M530.0,350.0 L600.0,350.0" fill="none" stroke="#4B4C24"/>
+<path d="M590.0,346.0 L600.0,350.0 L590.0,354.0 Z" fill="#4B4C24"/>
+<text x="565.0" y="344.5" font-size="10" text-anchor="middle">nie</text>
+<rect x="200" y="400" width="330" height="44" rx="6.6" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="365.0" y="425.8" font-size="11" text-anchor="middle">znany typ, poprawne pola, zerowe dopełnienie</text>
+<rect x="600" y="404" width="240" height="36" rx="5.4" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="425.8" font-size="11" text-anchor="middle">odrzucenie: wiadomość</text>
+<path d="M530.0,422.0 L600.0,422.0" fill="none" stroke="#4B4C24"/>
+<path d="M590.0,418.0 L600.0,422.0 L590.0,426.0 Z" fill="#4B4C24"/>
+<text x="565.0" y="416.5" font-size="10" text-anchor="middle">nie</text>
+<rect x="200" y="472" width="330" height="44" rx="6.6" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="365.0" y="497.8" font-size="11" text-anchor="middle">|t_ms − czas sesji − offset| ≤ 2 s</text>
+<rect x="600" y="476" width="240" height="36" rx="5.4" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="497.8" font-size="11" text-anchor="middle">odrzucenie: spóźniona (RollJam)</text>
+<path d="M530.0,494.0 L600.0,494.0" fill="none" stroke="#4B4C24"/>
+<path d="M590.0,490.0 L600.0,494.0 L590.0,498.0 Z" fill="#4B4C24"/>
+<text x="565.0" y="488.5" font-size="10" text-anchor="middle">nie</text>
+<rect x="200" y="544" width="330" height="50" rx="7.5" fill="#DCDDC6" stroke="#56572A"/>
+<text x="365.0" y="566.2" font-size="11" text-anchor="middle">przyjęcie: zapis fcnt,</text>
+<text x="365.0" y="579.5" font-size="11" text-anchor="middle">offset ← offset + (skew − offset) / 8</text>
+<path d="M365.0,84.0 L365.0,112.0" fill="none" stroke="#4B4C24"/>
+<path d="M369.0,102.0 L365.0,112.0 L361.0,102.0 Z" fill="#4B4C24"/>
+<text x="375.0" y="101.5" font-size="10" text-anchor="start">tak</text>
+<path d="M365.0,156.0 L365.0,184.0" fill="none" stroke="#4B4C24"/>
+<path d="M369.0,174.0 L365.0,184.0 L361.0,174.0 Z" fill="#4B4C24"/>
+<text x="375.0" y="173.5" font-size="10" text-anchor="start">tak</text>
+<path d="M365.0,228.0 L365.0,256.0" fill="none" stroke="#4B4C24"/>
+<path d="M369.0,246.0 L365.0,256.0 L361.0,246.0 Z" fill="#4B4C24"/>
+<text x="375.0" y="245.5" font-size="10" text-anchor="start">tak</text>
+<path d="M365.0,300.0 L365.0,328.0" fill="none" stroke="#4B4C24"/>
+<path d="M369.0,318.0 L365.0,328.0 L361.0,318.0 Z" fill="#4B4C24"/>
+<text x="375.0" y="317.5" font-size="10" text-anchor="start">tak</text>
+<path d="M365.0,372.0 L365.0,400.0" fill="none" stroke="#4B4C24"/>
+<path d="M369.0,390.0 L365.0,400.0 L361.0,390.0 Z" fill="#4B4C24"/>
+<text x="375.0" y="389.5" font-size="10" text-anchor="start">tak</text>
+<path d="M365.0,444.0 L365.0,472.0" fill="none" stroke="#4B4C24"/>
+<path d="M369.0,462.0 L365.0,472.0 L361.0,462.0 Z" fill="#4B4C24"/>
+<text x="375.0" y="461.5" font-size="10" text-anchor="start">tak</text>
+<path d="M365.0,516.0 L365.0,544.0" fill="none" stroke="#4B4C24"/>
+<path d="M369.0,534.0 L365.0,544.0 L361.0,534.0 Z" fill="#4B4C24"/>
+<text x="375.0" y="533.5" font-size="10" text-anchor="start">tak</text>
+<path d="M185.0,40.0 L185.0,300.0" fill="none" stroke="#4B4C24"/>
+<text x="167.0" y="167.2" font-size="11" text-anchor="end" font-style="italic">bez klucza:</text>
+<text x="167.0" y="180.4" font-size="11" text-anchor="end" font-style="italic">tanie sprawdzenia</text>
+<path d="M185.0,328.0 L185.0,444.0" fill="none" stroke="#4B4C24"/>
+<text x="167.0" y="389.8" font-size="11" text-anchor="end" font-style="italic">kryptografia</text>
+<path d="M185.0,472.0 L185.0,516.0" fill="none" stroke="#4B4C24"/>
+<text x="167.0" y="497.8" font-size="11" text-anchor="end" font-style="italic">czas</text>
+<path d="M185.0,544.0 L185.0,594.0" fill="none" stroke="#4B4C24"/>
+<text x="167.0" y="566.2" font-size="11" text-anchor="end" font-style="italic">stan sesji zmienia</text>
+<text x="167.0" y="579.5" font-size="11" text-anchor="end" font-style="italic">się dopiero tutaj</text>
+<rect x="600" y="630" width="240" height="60" rx="9.0" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="720.0" y="651.5" font-size="10" text-anchor="middle">liczniki odrzuceń według przyczyny;</text>
+<text x="720.0" y="663.5" font-size="10" text-anchor="middle">≥ 5 błędów MIC / powtórzeń w minutę</text>
+<text x="720.0" y="675.5" font-size="10" text-anchor="middle">→ alarm auth_failures</text>
+<path d="M720.0,512.0 L720.0,630.0" fill="none" stroke="#4B4C24" stroke-dasharray="6 4"/>
+<path d="M724.0,620.0 L720.0,630.0 L716.0,620.0 Z" fill="#4B4C24"/>
+</svg>

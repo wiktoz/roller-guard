@@ -44,3 +44,18 @@ export const LINK_LABEL: Record<string, string> = {
   joining: "łączenie",
   unknown: "nieznany",
 };
+
+export const COMMAND_STATUS: Record<string, string> = {
+  sent: "wysłana",
+  done: "wykonana",
+  rejected: "odrzucona",
+  failed: "nieudana",
+};
+
+// Polska odmiana po liczebniku: 1 alarm, 2 alarmy, 5 alarmów
+export function plural(n: number, one: string, few: string, many: string): string {
+  if (n === 1) return one;
+  const d = n % 10;
+  const dd = n % 100;
+  return d >= 2 && d <= 4 && (dd < 12 || dd > 14) ? few : many;
+}

@@ -19,5 +19,8 @@
 #define MEAS_FRAME_TYPE             0xB3        /* znacznik ramki pomiarowej */
 #define MEAS_FRAME_LEN              16          /* bajty */
 #define MEAS_TX_INTERVAL_MS         500         /* odstęp między ramkami → aktywność < 1 % */
+#define MEAS_SERIES_LEN             100         /* ramek w serii (punkt pomiarowy, 50 s) */
+#define MEAS_JAM_FRAME_TYPE         0xB4        /* znacznik ramki zakłócacza (zad. 3–4) */
+#define MEAS_JAM_LEN                60          /* bajty; z bajtem długości mieści się w FIFO (64 B) */
 
 #endif /* RADIO_PARAMS_H */

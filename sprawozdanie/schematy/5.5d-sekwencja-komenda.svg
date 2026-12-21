@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="670" viewBox="0 0 1160 670" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="110.0" y1="60" x2="110.0" y2="650" stroke="#A2A372" stroke-dasharray="5 4"/>
+<rect x="30" y="20" width="160" height="40" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="110.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Operator (panel)</text>
+<line x1="340.0" y1="60" x2="340.0" y2="650" stroke="#6B6C34" stroke-dasharray="5 4"/>
+<rect x="260" y="20" width="160" height="40" fill="#F6F6F0" stroke="#6B6C34"/>
+<text x="340.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Backend</text>
+<line x1="570.0" y1="60" x2="570.0" y2="650" stroke="#6B6C34" stroke-dasharray="5 4"/>
+<rect x="490" y="20" width="160" height="40" fill="#F6F6F0" stroke="#6B6C34"/>
+<text x="570.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Broker MQTT</text>
+<line x1="800.0" y1="60" x2="800.0" y2="650" stroke="#56572A" stroke-dasharray="5 4"/>
+<rect x="720" y="20" width="160" height="40" fill="#DCDDC6" stroke="#56572A"/>
+<text x="800.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Bramka</text>
+<line x1="1030.0" y1="60" x2="1030.0" y2="650" stroke="#6B6C34" stroke-dasharray="5 4"/>
+<rect x="950" y="20" width="160" height="40" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="1030.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Czujnik</text>
+<path d="M110.0,100.0 L340.0,100.0" fill="none" stroke="#4B4C24"/>
+<path d="M330.0,96.0 L340.0,100.0 L330.0,104.0 Z" fill="#4B4C24"/>
+<text x="225.0" y="81.0" font-size="11" text-anchor="middle">HTTPS: komenda DISARM</text>
+<text x="225.0" y="94.2" font-size="11" text-anchor="middle">(zalogowany operator)</text>
+<path d="M340.0,150.0 L570.0,150.0" fill="none" stroke="#4B4C24"/>
+<path d="M560.0,146.0 L570.0,150.0 L560.0,154.0 Z" fill="#4B4C24"/>
+<text x="455.0" y="131.0" font-size="11" text-anchor="middle">publish rg/v1/gw/gw-01/cmd</text>
+<text x="455.0" y="144.2" font-size="11" text-anchor="middle">{cmd_id, action, issued_at}</text>
+<path d="M570.0,195.0 L800.0,195.0" fill="none" stroke="#4B4C24"/>
+<path d="M790.0,191.0 L800.0,195.0 L790.0,199.0 Z" fill="#4B4C24"/>
+<text x="685.0" y="189.2" font-size="11" text-anchor="middle">cmd (ACL: tylko własne tematy)</text>
+<path d="M800.0,215.0 L830.0,215.0 L830.0,239.0 L800.0,239.0" fill="none" stroke="#4B4C24"/>
+<path d="M810.0,243.0 L800.0,239.0 L810.0,235.0 Z" fill="#4B4C24"/>
+<text x="840.0" y="224.2" font-size="11" text-anchor="start">odrzuca komendę starszą niż 30 s</text>
+<text x="840.0" y="237.4" font-size="11" text-anchor="start">albo z powtórzonym cmd_id</text>
+<path d="M800.0,290.0 L1030.0,290.0" fill="none" stroke="#4B4C24"/>
+<path d="M1020.0,286.0 L1030.0,290.0 L1020.0,294.0 Z" fill="#4B4C24"/>
+<text x="915.0" y="284.2" font-size="11" text-anchor="middle">DATA{CMD: DISARM} (K_s)</text>
+<path d="M1030.0,310.0 L1000.0,310.0 L1000.0,334.0 L1030.0,334.0" fill="none" stroke="#4B4C24"/>
+<path d="M1020.0,330.0 L1030.0,334.0 L1020.0,338.0 Z" fill="#4B4C24"/>
+<text x="990.0" y="319.2" font-size="11" text-anchor="end">rozbrojenie lokalnej logiki,</text>
+<text x="990.0" y="332.4" font-size="11" text-anchor="end">LED3 gaśnie</text>
+<path d="M1030.0,380.0 L800.0,380.0" fill="none" stroke="#4B4C24"/>
+<path d="M810.0,384.0 L800.0,380.0 L810.0,376.0 Z" fill="#4B4C24"/>
+<text x="915.0" y="374.2" font-size="11" text-anchor="middle">DATA{ACK acked_fcnt}</text>
+<path d="M800.0,430.0 L570.0,430.0" fill="none" stroke="#4B4C24"/>
+<path d="M580.0,434.0 L570.0,430.0 L580.0,426.0 Z" fill="#4B4C24"/>
+<text x="685.0" y="411.1" font-size="11" text-anchor="middle">publish cmd/result</text>
+<text x="685.0" y="424.2" font-size="11" text-anchor="middle">{cmd_id, status: done}</text>
+<path d="M570.0,480.0 L340.0,480.0" fill="none" stroke="#4B4C24"/>
+<path d="M350.0,484.0 L340.0,480.0 L350.0,476.0 Z" fill="#4B4C24"/>
+<text x="455.0" y="474.2" font-size="11" text-anchor="middle">cmd/result</text>
+<path d="M340.0,530.0 L110.0,530.0" fill="none" stroke="#4B4C24"/>
+<path d="M120.0,534.0 L110.0,530.0 L120.0,526.0 Z" fill="#4B4C24"/>
+<text x="225.0" y="524.2" font-size="11" text-anchor="middle">WebSocket: wynik komendy</text>
+<path d="M600,560 H1108 L1120,572 V604 H600 Z" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="860.0" y="579.2" font-size="11" text-anchor="middle">każda kolejna ramka bramki niesie żądany stan (flaga ARMED):</text>
+<text x="860.0" y="592.5" font-size="11" text-anchor="middle">stan jest synchronizowany przy każdym POLL, nawet gdy komenda zaginie</text>
+</svg>

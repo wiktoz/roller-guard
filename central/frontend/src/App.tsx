@@ -13,7 +13,15 @@ export default function App() {
       .catch(() => setUser(null));
   }, []);
 
-  if (user === undefined) return <div className="center muted">Ładowanie…</div>;
+  if (user === undefined)
+    return (
+      <div className="grid min-h-screen place-items-center bg-grid">
+        <div className="flex items-center gap-3 text-sm text-muted">
+          <span className="size-4 animate-spin rounded-full border-2 border-brand-200 border-t-brand-600" />
+          Ładowanie…
+        </div>
+      </div>
+    );
   if (user === null) return <Login onLogin={setUser} />;
   return (
     <Dashboard

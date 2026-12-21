@@ -10,11 +10,13 @@ skakanie po 5 kanałach, nadzór łącza i wykrywanie zagłuszania. Bramka przek
 
 | Dokument | Zawartość |
 |----------|-----------|
+| [INSTRUKCJA.md](INSTRUKCJA.md) | **prosta instrukcja uruchomienia krok po kroku (zacznij tutaj)** |
 | [docs/01-architektura.md](docs/01-architektura.md) | architektura, decyzje projektowe z uzasadnieniem, model zagrożeń, zakres |
 | [docs/02-protokol.md](docs/02-protokol.md) | specyfikacja protokołu radiowego (w tym skakanie po kanałach) i kanału MQTT |
 | [docs/03-sprzet.md](docs/03-sprzet.md) | sprzęt, połączenia, parametry radia, uwagi z testów na sprzęcie |
 | [docs/04-uruchomienie.md](docs/04-uruchomienie.md) | instrukcja uruchomienia od zera (etap 6b), sprawdzenie działania, typowe problemy |
 | [docs/05-testy.md](docs/05-testy.md) | plan testów bezpieczeństwa dla zespołu testującego, znane ograniczenia, wykonane testy |
+| [docs/06-pomiary-lacza.md](docs/06-pomiary-lacza.md) | procedura pomiarów łącza radiowego (etap 3) |
 
 ## Struktura
 
@@ -24,6 +26,7 @@ node/firmware/   czujnik: firmware STM32U545 (CMake); apps/roller_node.c = czujn
 gateway/         bramka (Python): proto/ (protokół), service/ (usługa + symulator), radio/ (SX1276), deploy/
 central/         centrala (Docker Compose): broker/ (Mosquitto), backend/ (FastAPI), frontend/ (React + Caddy)
 tools/           PKI, provisioning czujników, konta panelu, wdrożenie bramki, testy brokera
+measurements/    wyniki pomiarów łącza (etap 3)
 secrets/         klucze i certyfikaty: generowane lokalnie, poza repozytorium
 docs/            dokumentacja
 ```

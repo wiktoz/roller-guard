@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="120.0" y1="60" x2="120.0" y2="670" stroke="#6B6C34" stroke-dasharray="5 4"/>
+<rect x="40" y="20" width="160" height="40" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="120.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Czujnik</text>
+<line x1="450.0" y1="60" x2="450.0" y2="670" stroke="#56572A" stroke-dasharray="5 4"/>
+<rect x="370" y="20" width="160" height="40" fill="#DCDDC6" stroke="#56572A"/>
+<text x="450.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Bramka</text>
+<line x1="780.0" y1="60" x2="780.0" y2="670" stroke="#6B6C34" stroke-dasharray="5 4"/>
+<rect x="700" y="20" width="160" height="40" fill="#F6F6F0" stroke="#6B6C34"/>
+<text x="780.0" y="44.2" font-size="12" text-anchor="middle" font-weight="bold">Centrala</text>
+<path d="M120.0,85.0 L150.0,85.0 L150.0,109.0 L120.0,109.0" fill="none" stroke="#4B4C24"/>
+<path d="M130.0,113.0 L120.0,109.0 L130.0,105.0 Z" fill="#4B4C24"/>
+<text x="160.0" y="100.9" font-size="11" text-anchor="start">nonce_n ← TRNG (8 B)</text>
+<rect x="40" y="125" width="500" height="90" fill="none" stroke="#77786A"/>
+<path d="M40,125 H90 V137 L82,145 H40 Z" fill="white" stroke="#77786A"/>
+<text x="62.0" y="138.8" font-size="11" text-anchor="middle" font-weight="bold">loop</text>
+<text x="106.0" y="138.8" font-size="11" text-anchor="start">[5 kopii co 40 ms: 868,1 / 868,2 / 868,4 / 868,5 / 868,3 MHz]</text>
+<path d="M120.0,195.0 L450.0,195.0" fill="none" stroke="#4B4C24"/>
+<path d="M440.0,191.0 L450.0,195.0 L440.0,199.0 Z" fill="#4B4C24"/>
+<text x="285.0" y="176.0" font-size="11" text-anchor="middle">JOIN_REQ: nonce_n jawny; UID, wersja fw szyfrowane</text>
+<text x="285.0" y="189.2" font-size="11" text-anchor="middle">AES-128-CCM, klucz K_node</text>
+<path d="M450.0,235.0 L480.0,235.0 L480.0,259.0 L450.0,259.0" fill="none" stroke="#4B4C24"/>
+<path d="M460.0,263.0 L450.0,259.0 L460.0,255.0 Z" fill="#4B4C24"/>
+<text x="490.0" y="244.2" font-size="11" text-anchor="start">sprawdza MIC, UID, powtórzenie nonce_n;</text>
+<text x="490.0" y="257.4" font-size="11" text-anchor="start">losuje nonce_g</text>
+<path d="M450.0,320.0 L120.0,320.0" fill="none" stroke="#4B4C24"/>
+<path d="M130.0,324.0 L120.0,320.0 L130.0,316.0 Z" fill="#4B4C24"/>
+<text x="285.0" y="301.1" font-size="11" text-anchor="middle">JOIN_ACK: nonce_g; echo nonce_n, T_poll, flagi, t_net</text>
+<text x="285.0" y="314.2" font-size="11" text-anchor="middle">868,3 MHz, ≥ 30 ms po przewidywanym końcu serii</text>
+<path d="M40,340 H548 L560,352 V384 H40 Z" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="300.0" y="359.2" font-size="11" text-anchor="middle">obie strony: K_s ‖ sid = HMAC-SHA256(K_node, "RG1" ‖ adres ‖ nonce_n ‖ nonce_g)</text>
+<text x="300.0" y="372.4" font-size="11" text-anchor="middle">K_node nigdy nie pojawia się w eterze</text>
+<path d="M450.0,405.0 L480.0,405.0 L480.0,429.0 L450.0,429.0" fill="none" stroke="#4B4C24"/>
+<path d="M460.0,433.0 L450.0,429.0 L460.0,425.0 Z" fill="#4B4C24"/>
+<text x="490.0" y="414.2" font-size="11" text-anchor="start">sesja oczekująca</text>
+<text x="490.0" y="427.4" font-size="11" text-anchor="start">(dotychczasowa nadal ważna)</text>
+<path d="M120.0,480.0 L450.0,480.0" fill="none" stroke="#4B4C24"/>
+<path d="M440.0,476.0 L450.0,480.0 L440.0,484.0 Z" fill="#4B4C24"/>
+<text x="285.0" y="474.2" font-size="11" text-anchor="middle">DATA{STATUS}: pierwsza ramka nowej sesji (K_s)</text>
+<path d="M450.0,500.0 L480.0,500.0 L480.0,524.0 L450.0,524.0" fill="none" stroke="#4B4C24"/>
+<path d="M460.0,528.0 L450.0,524.0 L460.0,520.0 Z" fill="#4B4C24"/>
+<text x="490.0" y="515.9" font-size="11" text-anchor="start">sesja oczekująca → bieżąca</text>
+<path d="M450.0,565.0 L780.0,565.0" fill="none" stroke="#4B4C24"/>
+<path d="M770.0,561.0 L780.0,565.0 L770.0,569.0 Z" fill="#4B4C24"/>
+<text x="615.0" y="559.2" font-size="11" text-anchor="middle">MQTT: node/0001/status (link: ok)</text>
+<path d="M450.0,615.0 L120.0,615.0" fill="none" stroke="#4B4C24"/>
+<path d="M130.0,619.0 L120.0,615.0 L130.0,611.0 Z" fill="#4B4C24"/>
+<text x="285.0" y="609.2" font-size="11" text-anchor="middle">DATA{POLL} co T_poll, kanał według K_hop</text>
+</svg>

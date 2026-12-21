@@ -17,3 +17,4 @@ dist/
 
 # lokalna konfiguracja edytora (ścieżki z konkretnego komputera)
 .vscode/
+*.tsbuildinfo

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<text x="172.0" y="67.2" font-size="11" text-anchor="end" font-weight="bold">Pakiet radiowy</text>
+<text x="172.0" y="80.5" font-size="11" text-anchor="end" font-weight="bold">(55 B, ok. 8,8 ms)</text>
+<rect x="190" y="50" width="90.0" height="40" rx="0.0" fill="#F2F2EA" stroke="#77786A"/>
+<text x="235.0" y="67.5" font-size="10" text-anchor="middle">preambuła</text>
+<text x="235.0" y="79.5" font-size="10" text-anchor="middle">5 B</text>
+<rect x="280.0" y="50" width="54.0" height="40" rx="0.0" fill="#F2F2EA" stroke="#77786A"/>
+<text x="307.0" y="67.5" font-size="10" text-anchor="middle">sync</text>
+<text x="307.0" y="79.5" font-size="10" text-anchor="middle">3 B</text>
+<rect x="334.0" y="50" width="18.0" height="40" rx="0.0" fill="#F2F2EA" stroke="#77786A"/>
+<text x="343.0" y="73.5" font-size="10" text-anchor="middle">dł.</text>
+<rect x="352.0" y="50" width="792.0" height="40" rx="0.0" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="748.0" y="73.5" font-size="10" text-anchor="middle">ramka protokołu (44 B)</text>
+<rect x="1144.0" y="50" width="36.0" height="40" rx="0.0" fill="#F2F2EA" stroke="#77786A"/>
+<text x="1162.0" y="67.5" font-size="10" text-anchor="middle">CRC</text>
+<text x="1162.0" y="79.5" font-size="10" text-anchor="middle">2 B</text>
+<path d="M352.0,90.0 L190.0,170.0" fill="none" stroke="#A2A372" stroke-dasharray="6 4"/>
+<path d="M1144.0,90.0 L1180.0,170.0" fill="none" stroke="#A2A372" stroke-dasharray="6 4"/>
+<text x="172.0" y="190.2" font-size="11" text-anchor="end" font-weight="bold">Ramka protokołu</text>
+<text x="172.0" y="203.4" font-size="11" text-anchor="end" font-weight="bold">(44 B)</text>
+<rect x="190" y="170" width="22.5" height="46" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="201.2" y="190.5" font-size="10" text-anchor="middle">ver</text>
+<text x="201.2" y="202.5" font-size="10" text-anchor="middle">cls</text>
+<rect x="212.5" y="170" width="22.5" height="46" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="223.8" y="190.5" font-size="10" text-anchor="middle">net</text>
+<text x="223.8" y="202.5" font-size="10" text-anchor="middle">id</text>
+<rect x="235.0" y="170" width="45.0" height="46" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="257.5" y="196.5" font-size="10" text-anchor="middle">src</text>
+<rect x="280.0" y="170" width="45.0" height="46" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="302.5" y="196.5" font-size="10" text-anchor="middle">dst</text>
+<rect x="325.0" y="170" width="90.0" height="46" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="370.0" y="196.5" font-size="10" text-anchor="middle">fcnt</text>
+<rect x="415.0" y="170" width="22.5" height="46" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="426.2" y="196.5" font-size="10" text-anchor="middle">sid</text>
+<rect x="437.5" y="170" width="22.5" height="46" rx="0.0" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="448.8" y="196.5" font-size="10" text-anchor="middle">ttl</text>
+<rect x="460.0" y="170" width="540.0" height="46" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="730.0" y="196.5" font-size="10" text-anchor="middle">ładunek (24 B)</text>
+<rect x="1000.0" y="170" width="180.0" height="46" rx="0.0" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="1090.0" y="196.5" font-size="10" text-anchor="middle">MIC (8 B)</text>
+<text x="190.0" y="163.5" font-size="10" text-anchor="middle">0</text>
+<text x="212.5" y="163.5" font-size="10" text-anchor="middle">1</text>
+<text x="235.0" y="163.5" font-size="10" text-anchor="middle">2</text>
+<text x="280.0" y="163.5" font-size="10" text-anchor="middle">4</text>
+<text x="325.0" y="163.5" font-size="10" text-anchor="middle">6</text>
+<text x="415.0" y="163.5" font-size="10" text-anchor="middle">10</text>
+<text x="437.5" y="163.5" font-size="10" text-anchor="middle">11</text>
+<text x="460.0" y="163.5" font-size="10" text-anchor="middle">12</text>
+<text x="1000.0" y="163.5" font-size="10" text-anchor="middle">36</text>
+<text x="1180.0" y="163.5" font-size="10" text-anchor="middle">44</text>
+<rect x="190" y="224" width="247.5" height="22" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="313.8" y="238.5" font-size="10" text-anchor="middle">AAD (11 B): jawne, uwierzytelnione</text>
+<rect x="460.0" y="224" width="540.0" height="22" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="730.0" y="238.5" font-size="10" text-anchor="middle">zaszyfrowane i uwierzytelnione (AES-128-CCM)</text>
+<rect x="1000.0" y="224" width="180.0" height="22" rx="0.0" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="1090.0" y="238.5" font-size="10" text-anchor="middle">znacznik (MIC)</text>
+<path d="M460.0,246.0 L190.0,330.0" fill="none" stroke="#A2A372" stroke-dasharray="6 4"/>
+<path d="M1000.0,246.0 L1180.0,330.0" fill="none" stroke="#A2A372" stroke-dasharray="6 4"/>
+<text x="172.0" y="350.2" font-size="11" text-anchor="end" font-weight="bold">Ładunek DATA</text>
+<text x="172.0" y="363.4" font-size="11" text-anchor="end" font-weight="bold">po odszyfrowaniu (24 B)</text>
+<rect x="190" y="330" width="41.25" height="46" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="210.6" y="356.5" font-size="10" text-anchor="middle">typ</text>
+<rect x="231.25" y="330" width="41.25" height="46" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="251.9" y="356.5" font-size="10" text-anchor="middle">flagi</text>
+<rect x="272.5" y="330" width="165.0" height="46" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="355.0" y="356.5" font-size="10" text-anchor="middle">t_ms</text>
+<rect x="437.5" y="330" width="742.5" height="46" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="808.8" y="356.5" font-size="10" text-anchor="middle">treść zależna od typu, dopełniona zerami (18 B)</text>
+<text x="190.0" y="389.5" font-size="10" text-anchor="middle">0</text>
+<text x="231.2" y="389.5" font-size="10" text-anchor="middle">1</text>
+<text x="272.5" y="389.5" font-size="10" text-anchor="middle">2</text>
+<text x="437.5" y="389.5" font-size="10" text-anchor="middle">6</text>
+<text x="1180.0" y="389.5" font-size="10" text-anchor="middle">24</text>
+<rect x="190" y="420" width="14" height="14" rx="0.0" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="216.0" y="430.5" font-size="10" text-anchor="start">jawne, w AAD (uwierzytelnione)</text>
+<rect x="390" y="420" width="14" height="14" rx="0.0" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="416.0" y="430.5" font-size="10" text-anchor="start">jawne, niechronione (ttl)</text>
+<rect x="590" y="420" width="14" height="14" rx="0.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="616.0" y="430.5" font-size="10" text-anchor="start">zaszyfrowane i uwierzytelnione</text>
+<rect x="790" y="420" width="14" height="14" rx="0.0" fill="#FAE1DC" stroke="#B3361F"/>
+<text x="816.0" y="430.5" font-size="10" text-anchor="start">znacznik MIC</text>
+<rect x="990" y="420" width="14" height="14" rx="0.0" fill="#F2F2EA" stroke="#77786A"/>
+<text x="1016.0" y="430.5" font-size="10" text-anchor="start">warstwa fizyczna SX1276</text>
+</svg>

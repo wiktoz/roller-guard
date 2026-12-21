@@ -670,9 +670,8 @@ void app_main(void)
             }
         }
 
-        /* Ramka mogła przyjść już po odczycie `now` na początku pętli (f->t_ms > now). Ze starym `now`
-         * różnice now - last_rx_ms i wiek sesji przekręcały się przez zero (~49 dni), czyli fałszywa
-         * utrata nadzoru albo wygaśnięcie sesji i JOIN od nowa (20 razy w teście 5 h). */
+        /* Świeży `now`: ramka mogła przyjść po odczycie na początku pętli, a ze starym `now`
+         * różnica now - last_rx_ms przekręciłaby się przez zero. */
         now = HAL_GetTick();
         if (n.state == ST_JOINING) {
             joining_tick(now);

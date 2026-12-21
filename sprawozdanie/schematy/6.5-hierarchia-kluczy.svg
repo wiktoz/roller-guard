@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="Helvetica, Arial, 'Liberation Sans', 'DejaVu Sans', 'Noto Sans', Roboto, sans-serif" fill="#262712">
+<rect width="100%" height="100%" fill="white"/>
+<text x="28.0" y="19.2" font-size="12" text-anchor="start" font-weight="bold">Łącze radiowe czujnik–bramka</text>
+<rect x="40" y="30" width="330" height="50" rx="7.5" fill="#FFFFFF" stroke="#A2A372"/>
+<text x="205.0" y="52.0" font-size="12" text-anchor="middle">tools/provision_node.py</text>
+<text x="205.0" y="66.4" font-size="12" text-anchor="middle">(CSPRNG laptopa administratora)</text>
+<rect x="460" y="30" width="170" height="50" rx="7.5" fill="#EDEEE2" stroke="#6B6C34"/>
+<text x="545.0" y="59.2" font-size="12" text-anchor="middle">TRNG czujnika</text>
+<rect x="680" y="30" width="170" height="50" rx="7.5" fill="#DCDDC6" stroke="#56572A"/>
+<text x="765.0" y="59.2" font-size="12" text-anchor="middle">os.urandom bramki</text>
+<rect x="40" y="140" width="150" height="60" rx="9.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="115.0" y="167.0" font-size="12" text-anchor="middle" font-weight="bold">K_hop (16 B)</text>
+<text x="115.0" y="181.4" font-size="12" text-anchor="middle">wspólny dla sieci</text>
+<rect x="220" y="140" width="150" height="60" rx="9.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="295.0" y="160.6" font-size="11" text-anchor="middle" font-weight="bold">K_node (16 B)</text>
+<text x="295.0" y="173.8" font-size="11" text-anchor="middle">osobny dla czujnika;</text>
+<text x="295.0" y="187.0" font-size="11" text-anchor="middle">szyfruje JOIN_*</text>
+<rect x="460" y="140" width="170" height="60" rx="9.0" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="545.0" y="167.0" font-size="12" text-anchor="middle" font-weight="bold">nonce_n (8 B)</text>
+<text x="545.0" y="181.4" font-size="12" text-anchor="middle">jawny w JOIN_REQ</text>
+<rect x="680" y="140" width="170" height="60" rx="9.0" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="765.0" y="167.0" font-size="12" text-anchor="middle" font-weight="bold">nonce_g (8 B)</text>
+<text x="765.0" y="181.4" font-size="12" text-anchor="middle">jawny w JOIN_ACK</text>
+<rect x="25" y="270" width="180" height="70" rx="10.5" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="115.0" y="295.6" font-size="11" text-anchor="middle" font-weight="bold">kanał slotu n</text>
+<text x="115.0" y="308.8" font-size="11" text-anchor="middle">AES-128(K_hop, "RGHOP" ‖ n)</text>
+<text x="115.0" y="322.0" font-size="11" text-anchor="middle">mod 5</text>
+<rect x="220" y="270" width="630" height="60" rx="9.0" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="535.0" y="297.0" font-size="12" text-anchor="middle" font-weight="bold">KDF: HMAC-SHA256</text>
+<text x="535.0" y="311.4" font-size="12" text-anchor="middle">K_node, "RG1" ‖ adres (2 B) ‖ nonce_n ‖ nonce_g</text>
+<rect x="220" y="400" width="250" height="56" rx="8.4" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="345.0" y="425.0" font-size="12" text-anchor="middle" font-weight="bold">K_s = out[0..15]</text>
+<text x="345.0" y="439.4" font-size="12" text-anchor="middle">klucz sesji: tylko RAM, ≤ 24 h</text>
+<rect x="560" y="400" width="200" height="56" rx="8.4" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="660.0" y="425.0" font-size="12" text-anchor="middle" font-weight="bold">sid = out[16]</text>
+<text x="660.0" y="439.4" font-size="12" text-anchor="middle">identyfikator sesji (jawny)</text>
+<rect x="220" y="510" width="250" height="56" rx="8.4" fill="#FFFFFF" stroke="#3C3D2C"/>
+<text x="345.0" y="535.0" font-size="12" text-anchor="middle" font-weight="bold">AES-128-CCM ramek DATA</text>
+<text x="345.0" y="549.4" font-size="12" text-anchor="middle">szyfrowanie + MIC 8 B</text>
+<path d="M185.4,80.0 L138.5,140.0" fill="none" stroke="#4B4C24"/>
+<path d="M147.8,134.6 L138.5,140.0 L141.5,129.7 Z" fill="#4B4C24"/>
+<path d="M224.6,80.0 L271.5,140.0" fill="none" stroke="#4B4C24"/>
+<path d="M268.5,129.7 L271.5,140.0 L262.2,134.6 Z" fill="#4B4C24"/>
+<path d="M545.0,80.0 L545.0,140.0" fill="none" stroke="#4B4C24"/>
+<path d="M549.0,130.0 L545.0,140.0 L541.0,130.0 Z" fill="#4B4C24"/>
+<path d="M765.0,80.0 L765.0,140.0" fill="none" stroke="#4B4C24"/>
+<path d="M769.0,130.0 L765.0,140.0 L761.0,130.0 Z" fill="#4B4C24"/>
+<path d="M115.0,200.0 L115.0,270.0" fill="none" stroke="#4B4C24"/>
+<path d="M119.0,260.0 L115.0,270.0 L111.0,260.0 Z" fill="#4B4C24"/>
+<path d="M295.0,200.0 L295.0,270.0" fill="none" stroke="#4B4C24"/>
+<path d="M299.0,260.0 L295.0,270.0 L291.0,260.0 Z" fill="#4B4C24"/>
+<path d="M545.0,200.0 L545.0,270.0" fill="none" stroke="#4B4C24"/>
+<path d="M549.0,260.0 L545.0,270.0 L541.0,260.0 Z" fill="#4B4C24"/>
+<path d="M765.0,200.0 L765.0,270.0" fill="none" stroke="#4B4C24"/>
+<path d="M769.0,260.0 L765.0,270.0 L761.0,260.0 Z" fill="#4B4C24"/>
+<path d="M345.0,330.0 L345.0,400.0" fill="none" stroke="#4B4C24"/>
+<path d="M349.0,390.0 L345.0,400.0 L341.0,390.0 Z" fill="#4B4C24"/>
+<path d="M660.0,330.0 L660.0,400.0" fill="none" stroke="#4B4C24"/>
+<path d="M664.0,390.0 L660.0,400.0 L656.0,390.0 Z" fill="#4B4C24"/>
+<path d="M345.0,456.0 L345.0,510.0" fill="none" stroke="#4B4C24"/>
+<path d="M349.0,500.0 L345.0,510.0 L341.0,500.0 Z" fill="#4B4C24"/>
+<text x="908.0" y="19.2" font-size="12" text-anchor="start" font-weight="bold">Kanał bramka–centrala i panel</text>
+<rect x="920" y="30" width="260" height="60" rx="9.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="1050.0" y="49.8" font-size="12" text-anchor="middle" font-weight="bold">CA projektu</text>
+<text x="1050.0" y="64.2" font-size="12" text-anchor="middle">ECDSA P-256, ważny 3 lata</text>
+<text x="1050.0" y="78.6" font-size="12" text-anchor="middle">klucz tylko na laptopie</text>
+<rect x="950" y="130" width="230" height="50" rx="7.5" fill="#F6F6F0" stroke="#6B6C34"/>
+<text x="1065.0" y="152.2" font-size="11" text-anchor="middle" font-weight="bold">broker.crt</text>
+<text x="1065.0" y="165.4" font-size="11" text-anchor="middle">serwer MQTT (SAN: adresy)</text>
+<path d="M930.4,90.0 L930.4,155.0 L950.0,155.0" fill="none" stroke="#4B4C24"/>
+<path d="M940.0,151.0 L950.0,155.0 L940.0,159.0 Z" fill="#4B4C24"/>
+<rect x="950" y="205" width="230" height="50" rx="7.5" fill="#F6F6F0" stroke="#6B6C34"/>
+<text x="1065.0" y="227.2" font-size="11" text-anchor="middle" font-weight="bold">panel.crt</text>
+<text x="1065.0" y="240.4" font-size="11" text-anchor="middle">serwer HTTPS (SAN: adresy)</text>
+<path d="M930.4,90.0 L930.4,230.0 L950.0,230.0" fill="none" stroke="#4B4C24"/>
+<path d="M940.0,226.0 L950.0,230.0 L940.0,234.0 Z" fill="#4B4C24"/>
+<rect x="950" y="280" width="230" height="50" rx="7.5" fill="#F6F6F0" stroke="#6B6C34"/>
+<text x="1065.0" y="302.2" font-size="11" text-anchor="middle" font-weight="bold">backend.crt</text>
+<text x="1065.0" y="315.4" font-size="11" text-anchor="middle">klient MQTT, CN = backend</text>
+<path d="M930.4,90.0 L930.4,305.0 L950.0,305.0" fill="none" stroke="#4B4C24"/>
+<path d="M940.0,301.0 L950.0,305.0 L940.0,309.0 Z" fill="#4B4C24"/>
+<rect x="950" y="355" width="230" height="50" rx="7.5" fill="#DCDDC6" stroke="#56572A"/>
+<text x="1065.0" y="377.2" font-size="11" text-anchor="middle" font-weight="bold">gw-01.crt</text>
+<text x="1065.0" y="390.4" font-size="11" text-anchor="middle">klient MQTT, CN = gw-01</text>
+<path d="M930.4,90.0 L930.4,380.0 L950.0,380.0" fill="none" stroke="#4B4C24"/>
+<path d="M940.0,376.0 L950.0,380.0 L940.0,384.0 Z" fill="#4B4C24"/>
+<text x="928.0" y="444.5" font-size="10" text-anchor="start">certyfikaty końcowe: ECDSA P-256,</text>
+<text x="928.0" y="456.5" font-size="10" text-anchor="start">ważne 1 rok; CN = użytkownik w ACL</text>
+<rect x="920" y="490" width="260" height="60" rx="9.0" fill="#F3EDD3" stroke="#A08A3C"/>
+<text x="1050.0" y="517.2" font-size="11" text-anchor="middle" font-weight="bold">Hasła panelu</text>
+<text x="1050.0" y="530.5" font-size="11" text-anchor="middle">skróty argon2id w users.json</text>
+</svg>

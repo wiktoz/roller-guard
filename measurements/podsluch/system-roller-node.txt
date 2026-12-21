@@ -1,0 +1,11 @@
+/Users/wiktoz/Downloads/rg-system.complex16s: 20.9 s, 2.0 MS/s, środek 868.000 MHz
+   1.829 s  kanał -2 (868.1)   -37.9 dBFS  Δf  -2.2 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0000 -> dst 0001 fcnt 97 sid 20 ttl 0 | szyfrogram 1f3c09c7e0881734bdcd4c523f0e5487e26012af05f12677 | MIC 63c931bc5abb3332
+   1.864 s  kanał -2 (868.1)   -32.2 dBFS  Δf  -3.1 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0001 -> dst 0000 fcnt 100 sid 20 ttl 0 | szyfrogram 6b7a5de7053a55371546585e9346deb7fac7c92c956677dc | MIC c75a65d63219de0d
+   6.830 s  kanał +2 (868.5)   -38.0 dBFS  Δf  -4.6 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0000 -> dst 0001 fcnt 98 sid 20 ttl 0 | szyfrogram 69f3676aa43e3b17b7545f715e0020171e9f60de50abf8eb | MIC d7d6f06db97b1010
+   6.864 s  kanał +2 (868.5)   -31.9 dBFS  Δf  -3.0 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0001 -> dst 0000 fcnt 101 sid 20 ttl 0 | szyfrogram d38f9922970dbd214ccf1030397bede7cf10b66b3f437cc2 | MIC 362c008229849184
+  11.830 s  kanał +2 (868.5)   -39.3 dBFS  Δf  -0.8 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0000 -> dst 0001 fcnt 99 sid 20 ttl 0 | szyfrogram 4fc7f5f676417d5b0c8c5fcda5c6861f822e608673ea8a1c | MIC ef4da516a4b79358
+  11.865 s  kanał +2 (868.5)   -23.8 dBFS  Δf  -3.6 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0001 -> dst 0000 fcnt 102 sid 20 ttl 0 | szyfrogram 9a535ad0bc7554f4540ffc5ecf098011c173fef44ededd41 | MIC 96a2cfdb6f4d5c21
+  16.830 s  kanał +1 (868.4)   -41.1 dBFS  Δf  -1.5 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0000 -> dst 0001 fcnt 100 sid 20 ttl 0 | szyfrogram a9a94a3d70869c5b010036e5690036ff308dc75dc9b44fd3 | MIC 94f495a789f52061
+  16.865 s  kanał +1 (868.4)   -25.3 dBFS  Δf  -3.1 kHz  dł. 44  CRC OK   DATA v1 net 5A src 0001 -> dst 0000 fcnt 103 sid 20 ttl 0 | szyfrogram 69162851dbe552d40529aa59a8d03cee00dd305ebc58b745 | MIC ac10dd24c25e0157
+
+impulsy na kanałach: 8, pakiety z poprawnym CRC: 8, na kanał: -2: 2, +1: 2, +2: 4

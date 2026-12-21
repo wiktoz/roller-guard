@@ -1,0 +1,134 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="6.5-hierarchia-kluczy" name="Klucze i ich pochodzenie">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="600" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="Łącze radiowe czujnik–bramka" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="5" width="840" height="20" />
+        </mxCell>
+        <mxCell id="c3" value="tools/provision_node.py&lt;br&gt;(CSPRNG laptopa administratora)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#A2A372;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="30" width="330" height="50" />
+        </mxCell>
+        <mxCell id="c4" value="TRNG czujnika" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="30" width="170" height="50" />
+        </mxCell>
+        <mxCell id="c5" value="os.urandom bramki" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#DCDDC6;strokeColor=#56572A;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="680" y="30" width="170" height="50" />
+        </mxCell>
+        <mxCell id="c6" value="&lt;b&gt;K_hop (16 B)&lt;/b&gt;&lt;br&gt;wspólny dla sieci" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="140" width="150" height="60" />
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;K_node (16 B)&lt;/b&gt;&lt;br&gt;osobny dla czujnika;&lt;br&gt;szyfruje JOIN_*" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="220" y="140" width="150" height="60" />
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;nonce_n (8 B)&lt;/b&gt;&lt;br&gt;jawny w JOIN_REQ" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="140" width="170" height="60" />
+        </mxCell>
+        <mxCell id="c9" value="&lt;b&gt;nonce_g (8 B)&lt;/b&gt;&lt;br&gt;jawny w JOIN_ACK" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="680" y="140" width="170" height="60" />
+        </mxCell>
+        <mxCell id="c10" value="&lt;b&gt;kanał slotu n&lt;/b&gt;&lt;br&gt;AES-128(K_hop, &quot;RGHOP&quot; ‖ n)&lt;br&gt;mod 5" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="25" y="270" width="180" height="70" />
+        </mxCell>
+        <mxCell id="c11" value="&lt;b&gt;KDF: HMAC-SHA256&lt;/b&gt;&lt;br&gt;K_node, &quot;RG1&quot; ‖ adres (2 B) ‖ nonce_n ‖ nonce_g" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="220" y="270" width="630" height="60" />
+        </mxCell>
+        <mxCell id="c12" value="&lt;b&gt;K_s = out[0..15]&lt;/b&gt;&lt;br&gt;klucz sesji: tylko RAM, ≤ 24 h" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="220" y="400" width="250" height="56" />
+        </mxCell>
+        <mxCell id="c13" value="&lt;b&gt;sid = out[16]&lt;/b&gt;&lt;br&gt;identyfikator sesji (jawny)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="400" width="200" height="56" />
+        </mxCell>
+        <mxCell id="c14" value="&lt;b&gt;AES-128-CCM ramek DATA&lt;/b&gt;&lt;br&gt;szyfrowanie + MIC 8 B" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#3C3D2C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="220" y="510" width="250" height="56" />
+        </mxCell>
+        <mxCell id="c15" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c3" target="c6">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c16" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c3" target="c7">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c17" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c4" target="c8">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c18" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c5" target="c9">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c19" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c6" target="c10">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c20" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.11904761904761904;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c7" target="c11">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c21" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5158730158730159;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c8" target="c11">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c22" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8650793650793651;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c9" target="c11">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c23" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.1984126984126984;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c11" target="c12">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c24" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.6984126984126984;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="c11" target="c13">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c25" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="c12" target="c14">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c26" value="Kanał bramka–centrala i panel" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="900" y="5" width="290" height="20" />
+        </mxCell>
+        <mxCell id="c27" value="&lt;b&gt;CA projektu&lt;/b&gt;&lt;br&gt;ECDSA P-256, ważny 3 lata&lt;br&gt;klucz tylko na laptopie" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="920" y="30" width="260" height="60" />
+        </mxCell>
+        <mxCell id="c28" value="&lt;b&gt;broker.crt&lt;/b&gt;&lt;br&gt;serwer MQTT (SAN: adresy)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="130" width="230" height="50" />
+        </mxCell>
+        <mxCell id="c29" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.04;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c27" target="c28">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="930.4" y="155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c30" value="&lt;b&gt;panel.crt&lt;/b&gt;&lt;br&gt;serwer HTTPS (SAN: adresy)" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="205" width="230" height="50" />
+        </mxCell>
+        <mxCell id="c31" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.04;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c27" target="c30">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="930.4" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c32" value="&lt;b&gt;backend.crt&lt;/b&gt;&lt;br&gt;klient MQTT, CN = backend" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="280" width="230" height="50" />
+        </mxCell>
+        <mxCell id="c33" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.04;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c27" target="c32">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="930.4" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c34" value="&lt;b&gt;gw-01.crt&lt;/b&gt;&lt;br&gt;klient MQTT, CN = gw-01" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#DCDDC6;strokeColor=#56572A;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="355" width="230" height="50" />
+        </mxCell>
+        <mxCell id="c35" value="" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;labelBackgroundColor=#ffffff;exitX=0.04;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c27" target="c34">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="930.4" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c36" value="certyfikaty końcowe: ECDSA P-256,&lt;br&gt;ważne 1 rok; CN = użytkownik w ACL" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;align=left;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="920" y="430" width="270" height="34" />
+        </mxCell>
+        <mxCell id="c37" value="&lt;b&gt;Hasła panelu&lt;/b&gt;&lt;br&gt;skróty argon2id w users.json" style="rounded=1;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="920" y="490" width="260" height="60" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

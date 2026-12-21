@@ -1,0 +1,96 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="5.5d-sekwencja-komenda" name="Sekwencja: komenda z panelu">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="670" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="Operator (panel)" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#FFFFFF;strokeColor=#A2A372;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="20" width="160" height="630" />
+        </mxCell>
+        <mxCell id="c3" value="Backend" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="260" y="20" width="160" height="630" />
+        </mxCell>
+        <mxCell id="c4" value="Broker MQTT" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F6F6F0;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="490" y="20" width="160" height="630" />
+        </mxCell>
+        <mxCell id="c5" value="Bramka" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#DCDDC6;strokeColor=#56572A;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="20" width="160" height="630" />
+        </mxCell>
+        <mxCell id="c6" value="Czujnik" style="shape=umlLifeline;perimeter=lifelinePerimeter;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#EDEEE2;strokeColor=#6B6C34;fontSize=12;align=center;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="950" y="20" width="160" height="630" />
+        </mxCell>
+        <mxCell id="c7" value="HTTPS: komenda DISARM&lt;br&gt;(zalogowany operator)" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="110" y="100" />
+            <mxPoint as="targetPoint" x="340" y="100" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" value="publish rg/v1/gw/gw-01/cmd&lt;br&gt;{cmd_id, action, issued_at}" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="340" y="150" />
+            <mxPoint as="targetPoint" x="570" y="150" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c9" value="cmd (ACL: tylko własne tematy)" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="570" y="195" />
+            <mxPoint as="targetPoint" x="800" y="195" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" value="odrzuca komendę starszą niż 30 s&lt;br&gt;albo z powtórzonym cmd_id" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;align=left;spacingLeft=6;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="800" y="215" />
+            <mxPoint as="targetPoint" x="800" y="239" />
+            <Array as="points">
+              <mxPoint x="830" y="215" />
+              <mxPoint x="830" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c11" value="DATA{CMD: DISARM} (K_s)" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="800" y="290" />
+            <mxPoint as="targetPoint" x="1030" y="290" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c12" value="rozbrojenie lokalnej logiki,&lt;br&gt;LED3 gaśnie" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;align=right;spacingRight=6;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1030" y="310" />
+            <mxPoint as="targetPoint" x="1030" y="334" />
+            <Array as="points">
+              <mxPoint x="1000" y="310" />
+              <mxPoint x="1000" y="334" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c13" value="DATA{ACK acked_fcnt}" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1030" y="380" />
+            <mxPoint as="targetPoint" x="800" y="380" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c14" value="publish cmd/result&lt;br&gt;{cmd_id, status: done}" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="800" y="430" />
+            <mxPoint as="targetPoint" x="570" y="430" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c15" value="cmd/result" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="570" y="480" />
+            <mxPoint as="targetPoint" x="340" y="480" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c16" value="WebSocket: wynik komendy" style="html=1;rounded=0;endArrow=block;endFill=1;strokeColor=#4B4C24;fontFamily=Helvetica;fontColor=#262712;fontSize=11;startArrow=none;verticalAlign=bottom;labelBackgroundColor=none;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="340" y="530" />
+            <mxPoint as="targetPoint" x="110" y="530" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c17" value="każda kolejna ramka bramki niesie żądany stan (flaga ARMED):&lt;br&gt;stan jest synchronizowany przy każdym POLL, nawet gdy komenda zaginie" style="shape=note;size=12;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#262712;fillColor=#F3EDD3;strokeColor=#A08A3C;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="600" y="560" width="520" height="44" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

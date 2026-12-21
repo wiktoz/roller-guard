@@ -1,0 +1,2 @@
+time,label,distance_m,series,sent,received,crc_errors,lost,per,rssi_mean_dBm,rssi_min_dBm,rssi_max_dBm,scan_m2_dBm,scan_m1_dBm,scan_0_dBm,scan_p1_dBm,scan_p2_dBm,note
+2026-12-15T02:14:19,LOS,1.0,1,100,100,0,0,0.0000,-6.19,-9.5,-5.0,,,,,,
